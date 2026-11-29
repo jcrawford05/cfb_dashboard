@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T04:44:37.539Z",
+  "generatedAt": "2026-11-29T03:45:34.214Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -364,21 +364,21 @@
         },
         {
           "category": "closest-game",
-          "gameId": "cfbd-401866473",
+          "gameId": "cfbd-401858316",
           "teamId": null,
-          "description": "Toledo at Ohio finished with a 3-point margin."
+          "description": "SMU at Stanford finished with a 1-point margin."
         },
         {
           "category": "highest-scoring",
-          "gameId": "cfbd-401856879",
+          "gameId": "cfbd-401856877",
           "teamId": null,
-          "description": "TCU and Texas Tech combined for 75 points."
+          "description": "Kansas and Oklahoma State combined for 96 points."
         },
         {
           "category": "largest-margin",
-          "gameId": "cfbd-401856762",
+          "gameId": "cfbd-401856760",
           "teamId": null,
-          "description": "Ole Miss won by 24 points."
+          "description": "Georgia won by 63 points."
         },
         {
           "category": "ranking-mover",

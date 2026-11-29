@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T04:44:37.539Z",
+  "generatedAt": "2026-11-29T03:45:34.214Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -17,7 +17,15 @@
       "teamId": "197",
       "category": "passing",
       "stat": "YDS",
-      "value": 3533
+      "value": 3926
+    },
+    {
+      "playerId": "5121169",
+      "name": "Darian Mensah",
+      "teamId": "2390",
+      "category": "passing",
+      "stat": "YDS",
+      "value": 3755
     },
     {
       "playerId": "4869991",
@@ -25,7 +33,15 @@
       "teamId": "2226",
       "category": "passing",
       "stat": "YDS",
-      "value": 3470
+      "value": 3723
+    },
+    {
+      "playerId": "5084084",
+      "name": "Kevin Jennings",
+      "teamId": "2567",
+      "category": "passing",
+      "stat": "YDS",
+      "value": 3533
     },
     {
       "playerId": "4801717",
@@ -36,14 +52,6 @@
       "value": 3456
     },
     {
-      "playerId": "5121169",
-      "name": "Darian Mensah",
-      "teamId": "2390",
-      "category": "passing",
-      "stat": "YDS",
-      "value": 3324
-    },
-    {
       "playerId": "5165807",
       "name": "Marcus Stokes",
       "teamId": "235",
@@ -52,12 +60,20 @@
       "value": 3307
     },
     {
-      "playerId": "5084084",
-      "name": "Kevin Jennings",
-      "teamId": "2567",
+      "playerId": "4685454",
+      "name": "Jayden Maiava",
+      "teamId": "30",
       "category": "passing",
       "stat": "YDS",
-      "value": 3208
+      "value": 3252
+    },
+    {
+      "playerId": "5078810",
+      "name": "Sam Leavitt",
+      "teamId": "99",
+      "category": "passing",
+      "stat": "YDS",
+      "value": 3248
     },
     {
       "playerId": "5212654",
@@ -76,28 +92,36 @@
       "value": 3090
     },
     {
-      "playerId": "4685454",
-      "name": "Jayden Maiava",
-      "teamId": "30",
-      "category": "passing",
-      "stat": "YDS",
-      "value": 3073
-    },
-    {
-      "playerId": "5078810",
-      "name": "Sam Leavitt",
-      "teamId": "99",
-      "category": "passing",
-      "stat": "YDS",
-      "value": 3017
-    },
-    {
       "playerId": "5219258",
       "name": "Aiden Flora",
       "teamId": "66",
       "category": "rushing",
       "stat": "YDS",
-      "value": 1506
+      "value": 1714
+    },
+    {
+      "playerId": "5220473",
+      "name": "Jackson Gutierrez",
+      "teamId": "2426",
+      "category": "rushing",
+      "stat": "YDS",
+      "value": 1569
+    },
+    {
+      "playerId": "5164332",
+      "name": "Nate Sheppard",
+      "teamId": "150",
+      "category": "rushing",
+      "stat": "YDS",
+      "value": 1508
+    },
+    {
+      "playerId": "5146712",
+      "name": "Dylan Riley",
+      "teamId": "68",
+      "category": "rushing",
+      "stat": "YDS",
+      "value": 1468
     },
     {
       "playerId": "5151369",
@@ -108,20 +132,12 @@
       "value": 1440
     },
     {
-      "playerId": "5164332",
-      "name": "Nate Sheppard",
-      "teamId": "150",
+      "playerId": "4911971",
+      "name": "Jahiem White",
+      "teamId": "249",
       "category": "rushing",
       "stat": "YDS",
-      "value": 1436
-    },
-    {
-      "playerId": "5220473",
-      "name": "Jackson Gutierrez",
-      "teamId": "2426",
-      "category": "rushing",
-      "stat": "YDS",
-      "value": 1403
+      "value": 1415
     },
     {
       "playerId": "5088888",
@@ -140,28 +156,12 @@
       "value": 1370
     },
     {
-      "playerId": "4911971",
-      "name": "Jahiem White",
-      "teamId": "249",
-      "category": "rushing",
-      "stat": "YDS",
-      "value": 1362
-    },
-    {
-      "playerId": "5146712",
-      "name": "Dylan Riley",
-      "teamId": "68",
-      "category": "rushing",
-      "stat": "YDS",
-      "value": 1360
-    },
-    {
       "playerId": "5258016",
       "name": "Caleb Hawkins",
       "teamId": "197",
       "category": "rushing",
       "stat": "YDS",
-      "value": 1270
+      "value": 1339
     },
     {
       "playerId": "4918103",
@@ -169,7 +169,7 @@
       "teamId": "277",
       "category": "rushing",
       "stat": "YDS",
-      "value": 1215
+      "value": 1258
     },
     {
       "playerId": "5079720",
@@ -177,7 +177,7 @@
       "teamId": "194",
       "category": "receiving",
       "stat": "YDS",
-      "value": 1482
+      "value": 1572
     },
     {
       "playerId": "5289510",
@@ -193,7 +193,15 @@
       "teamId": "183",
       "category": "receiving",
       "stat": "YDS",
-      "value": 1257
+      "value": 1274
+    },
+    {
+      "playerId": "5219476",
+      "name": "Isaiah Myers",
+      "teamId": "2623",
+      "category": "receiving",
+      "stat": "YDS",
+      "value": 1272
     },
     {
       "playerId": "5153074",
@@ -201,7 +209,23 @@
       "teamId": "154",
       "category": "receiving",
       "stat": "YDS",
-      "value": 1184
+      "value": 1270
+    },
+    {
+      "playerId": "5146735",
+      "name": "Charlie Becker",
+      "teamId": "84",
+      "category": "receiving",
+      "stat": "YDS",
+      "value": 1246
+    },
+    {
+      "playerId": "4923226",
+      "name": "Collin Dixon",
+      "teamId": "356",
+      "category": "receiving",
+      "stat": "YDS",
+      "value": 1170
     },
     {
       "playerId": "5031157",
@@ -212,44 +236,20 @@
       "value": 1159
     },
     {
-      "playerId": "5146735",
-      "name": "Charlie Becker",
-      "teamId": "84",
-      "category": "receiving",
-      "stat": "YDS",
-      "value": 1117
-    },
-    {
-      "playerId": "4914830",
-      "name": "Easton Messer",
+      "playerId": "4920163",
+      "name": "Kelby Valsin",
       "teamId": "2226",
       "category": "receiving",
       "stat": "YDS",
-      "value": 1090
+      "value": 1130
     },
     {
-      "playerId": "4923226",
-      "name": "Collin Dixon",
-      "teamId": "356",
+      "playerId": "5218891",
+      "name": "Mario Sanders II",
+      "teamId": "2572",
       "category": "receiving",
       "stat": "YDS",
-      "value": 1083
-    },
-    {
-      "playerId": "5219476",
-      "name": "Isaiah Myers",
-      "teamId": "2623",
-      "category": "receiving",
-      "stat": "YDS",
-      "value": 1064
-    },
-    {
-      "playerId": "5189530",
-      "name": "Joseph Williams",
-      "teamId": "38",
-      "category": "receiving",
-      "stat": "YDS",
-      "value": 1045
+      "value": 1113
     }
   ]
 }
