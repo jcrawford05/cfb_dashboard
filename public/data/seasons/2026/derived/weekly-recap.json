@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T03:45:34.214Z",
+  "generatedAt": "2026-11-29T16:58:06.927Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -358,9 +358,9 @@
       "cards": [
         {
           "category": "biggest-upset",
-          "gameId": "cfbd-401862838",
-          "teamId": "218",
-          "description": "Temple upset Memphis (unranked over ranked)."
+          "gameId": "cfbd-401856757",
+          "teamId": "2",
+          "description": "Auburn upset Alabama (unranked over ranked)."
         },
         {
           "category": "closest-game",

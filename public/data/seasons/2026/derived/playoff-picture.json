@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-29T03:45:34.214Z",
+  "generatedAt": "2026-11-29T16:58:06.927Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -18,9 +18,9 @@
       "losses": 1,
       "ties": 0,
       "conference": "SEC",
-      "remainingGames": 0,
-      "rankedOpponentsRemaining": 0,
-      "remainingStrength": null,
+      "remainingGames": 1,
+      "rankedOpponentsRemaining": 1,
+      "remainingStrength": 0.83,
       "recentForm": "WWWWW"
     },
     {
@@ -42,9 +42,9 @@
       "losses": 2,
       "ties": 0,
       "conference": "SEC",
-      "remainingGames": 0,
-      "rankedOpponentsRemaining": 0,
-      "remainingStrength": null,
+      "remainingGames": 1,
+      "rankedOpponentsRemaining": 1,
+      "remainingStrength": 0.92,
       "recentForm": "WWWWW"
     },
     {
@@ -75,13 +75,13 @@
       "teamId": "333",
       "rank": 6,
       "wins": 9,
-      "losses": 2,
+      "losses": 3,
       "ties": 0,
       "conference": "SEC",
-      "remainingGames": 1,
+      "remainingGames": 0,
       "rankedOpponentsRemaining": 0,
-      "remainingStrength": 0.64,
-      "recentForm": "WWWWL"
+      "remainingStrength": null,
+      "recentForm": "LWWWW"
     },
     {
       "teamId": "2390",
@@ -114,9 +114,9 @@
       "losses": 2,
       "ties": 0,
       "conference": "Big Ten",
-      "remainingGames": 0,
-      "rankedOpponentsRemaining": 0,
-      "remainingStrength": null,
+      "remainingGames": 1,
+      "rankedOpponentsRemaining": 1,
+      "remainingStrength": 0.83,
       "recentForm": "LLWWW"
     },
     {
@@ -147,13 +147,13 @@
       "teamId": "2483",
       "rank": 12,
       "wins": 8,
-      "losses": 3,
+      "losses": 4,
       "ties": 0,
       "conference": "Big Ten",
-      "remainingGames": 1,
-      "rankedOpponentsRemaining": 1,
-      "remainingStrength": 0.64,
-      "recentForm": "WWWWL"
+      "remainingGames": 0,
+      "rankedOpponentsRemaining": 0,
+      "remainingStrength": null,
+      "recentForm": "LWWWW"
     },
     {
       "teamId": "2294",
@@ -174,9 +174,9 @@
       "losses": 2,
       "ties": 0,
       "conference": "Big Ten",
-      "remainingGames": 0,
-      "rankedOpponentsRemaining": 0,
-      "remainingStrength": null,
+      "remainingGames": 1,
+      "rankedOpponentsRemaining": 1,
+      "remainingStrength": 0.83,
       "recentForm": "WLWWW"
     },
     {
@@ -194,14 +194,14 @@
     {
       "teamId": "12",
       "rank": 16,
-      "wins": 8,
+      "wins": 9,
       "losses": 3,
       "ties": 0,
       "conference": "Big 12",
-      "remainingGames": 1,
+      "remainingGames": 0,
       "rankedOpponentsRemaining": 0,
-      "remainingStrength": 0.55,
-      "recentForm": "WLWLW"
+      "remainingStrength": null,
+      "recentForm": "WWLWL"
     },
     {
       "teamId": "201",
@@ -218,14 +218,14 @@
     {
       "teamId": "248",
       "rank": 18,
-      "wins": 8,
+      "wins": 9,
       "losses": 3,
       "ties": 0,
       "conference": "Big 12",
-      "remainingGames": 1,
+      "remainingGames": 0,
       "rankedOpponentsRemaining": 0,
-      "remainingStrength": 0.55,
-      "recentForm": "WLWLW"
+      "remainingStrength": null,
+      "recentForm": "WWLWL"
     },
     {
       "teamId": "97",
@@ -290,14 +290,14 @@
     {
       "teamId": "264",
       "rank": 24,
-      "wins": 7,
+      "wins": 8,
       "losses": 4,
       "ties": 0,
       "conference": "Big Ten",
-      "remainingGames": 1,
-      "rankedOpponentsRemaining": 1,
-      "remainingStrength": 0.73,
-      "recentForm": "WWLWW"
+      "remainingGames": 0,
+      "rankedOpponentsRemaining": 0,
+      "remainingStrength": null,
+      "recentForm": "WWWLW"
     },
     {
       "teamId": "158",
