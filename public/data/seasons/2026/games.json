@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T05:51:11.071Z",
+  "generatedAt": "2026-12-03T10:18:53.577Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -13361,10 +13361,10 @@
       "seasonType": "regular",
       "startDate": "2026-12-06T01:00:00.000Z",
       "startTimeTBD": false,
-      "homeId": "26",
-      "awayId": "84",
-      "homeName": "UCLA",
-      "awayName": "Indiana",
+      "homeId": "84",
+      "awayId": "26",
+      "homeName": "Indiana",
+      "awayName": "UCLA",
       "homeScore": null,
       "awayScore": null,
       "status": "scheduled",
