@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T04:24:14.793Z",
+  "generatedAt": "2026-12-05T17:15:59.012Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -52,6 +52,14 @@
       "value": 3533
     },
     {
+      "playerId": "5105849",
+      "name": "Devon Dampier",
+      "teamId": "254",
+      "category": "passing",
+      "stat": "YDS",
+      "value": 3329
+    },
+    {
       "playerId": "5165807",
       "name": "Marcus Stokes",
       "teamId": "235",
@@ -84,14 +92,6 @@
       "value": 3148
     },
     {
-      "playerId": "4685740",
-      "name": "Max Johnson",
-      "teamId": "290",
-      "category": "passing",
-      "stat": "YDS",
-      "value": 3114
-    },
-    {
       "playerId": "5219258",
       "name": "Aiden Flora",
       "teamId": "66",
@@ -108,20 +108,20 @@
       "value": 1569
     },
     {
+      "playerId": "5146712",
+      "name": "Dylan Riley",
+      "teamId": "68",
+      "category": "rushing",
+      "stat": "YDS",
+      "value": 1511
+    },
+    {
       "playerId": "5164332",
       "name": "Nate Sheppard",
       "teamId": "150",
       "category": "rushing",
       "stat": "YDS",
       "value": 1508
-    },
-    {
-      "playerId": "5146712",
-      "name": "Dylan Riley",
-      "teamId": "68",
-      "category": "rushing",
-      "stat": "YDS",
-      "value": 1468
     },
     {
       "playerId": "5151369",
@@ -236,20 +236,20 @@
       "value": 1170
     },
     {
+      "playerId": "5290573",
+      "name": "Rasean Jones",
+      "teamId": "68",
+      "category": "receiving",
+      "stat": "YDS",
+      "value": 1141
+    },
+    {
       "playerId": "4920163",
       "name": "Kelby Valsin",
       "teamId": "2226",
       "category": "receiving",
       "stat": "YDS",
       "value": 1130
-    },
-    {
-      "playerId": "5218891",
-      "name": "Mario Sanders II",
-      "teamId": "2572",
-      "category": "receiving",
-      "stat": "YDS",
-      "value": 1113
     }
   ]
 }

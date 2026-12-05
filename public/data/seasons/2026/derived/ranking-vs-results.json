@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T04:24:14.793Z",
+  "generatedAt": "2026-12-05T17:15:59.012Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -29,11 +29,11 @@
       "rank": 2,
       "rankPercentile": 96,
       "winPercentage": 1,
-      "scheduleStrength": 0.55,
-      "pointDifferential": 19.83,
+      "scheduleStrength": 0.58,
+      "pointDifferential": 18.38,
       "pointDifferentialPercentile": 97.47,
-      "performanceScore": 85.74,
-      "gap": -10.26
+      "performanceScore": 86.64,
+      "gap": -9.36
     },
     {
       "teamId": "87",
@@ -67,9 +67,9 @@
       "winPercentage": 0.83,
       "scheduleStrength": 0.64,
       "pointDifferential": 14.67,
-      "pointDifferentialPercentile": 94.09,
-      "performanceScore": 80.76,
-      "gap": -3.24
+      "pointDifferentialPercentile": 94.51,
+      "performanceScore": 80.89,
+      "gap": -3.11
     },
     {
       "teamId": "2633",
@@ -100,12 +100,12 @@
       "teamName": "Texas Tech",
       "rank": 8,
       "rankPercentile": 72,
-      "winPercentage": 0.92,
-      "scheduleStrength": 0.55,
-      "pointDifferential": 14.75,
-      "pointDifferentialPercentile": 94.51,
-      "performanceScore": 81.52,
-      "gap": 9.52
+      "winPercentage": 0.85,
+      "scheduleStrength": 0.58,
+      "pointDifferential": 13.54,
+      "pointDifferentialPercentile": 92.41,
+      "performanceScore": 78.97,
+      "gap": 6.97
     },
     {
       "teamId": "252",
@@ -115,9 +115,9 @@
       "winPercentage": 0.83,
       "scheduleStrength": 0.55,
       "pointDifferential": 13,
-      "pointDifferentialPercentile": 91.14,
-      "performanceScore": 77.18,
-      "gap": 9.18
+      "pointDifferentialPercentile": 91.56,
+      "performanceScore": 77.3,
+      "gap": 9.3
     },
     {
       "teamId": "84",
@@ -173,11 +173,11 @@
       "rank": 14,
       "rankPercentile": 48,
       "winPercentage": 0.75,
-      "scheduleStrength": 0.57,
+      "scheduleStrength": 0.56,
       "pointDifferential": 13,
-      "pointDifferentialPercentile": 91.14,
-      "performanceScore": 74.44,
-      "gap": 26.44
+      "pointDifferentialPercentile": 91.56,
+      "performanceScore": 74.27,
+      "gap": 26.27
     },
     {
       "teamId": "26",
@@ -185,11 +185,11 @@
       "rank": 15,
       "rankPercentile": 44,
       "winPercentage": 0.83,
-      "scheduleStrength": 0.51,
+      "scheduleStrength": 0.5,
       "pointDifferential": 12.17,
       "pointDifferentialPercentile": 89.87,
-      "performanceScore": 75.6,
-      "gap": 31.6
+      "performanceScore": 75.3,
+      "gap": 31.3
     },
     {
       "teamId": "248",
@@ -259,9 +259,9 @@
       "winPercentage": 0.67,
       "scheduleStrength": 0.62,
       "pointDifferential": 13.67,
-      "pointDifferentialPercentile": 91.98,
-      "performanceScore": 72.86,
-      "gap": 52.86
+      "pointDifferentialPercentile": 92.83,
+      "performanceScore": 73.11,
+      "gap": 53.11
     },
     {
       "teamId": "2335",
@@ -280,12 +280,12 @@
       "teamName": "Boise State",
       "rank": 23,
       "rankPercentile": 12,
-      "winPercentage": 0.83,
+      "winPercentage": 0.85,
       "scheduleStrength": 0.54,
-      "pointDifferential": 12.33,
+      "pointDifferential": 12.23,
       "pointDifferentialPercentile": 90.3,
-      "performanceScore": 76.62,
-      "gap": 64.62
+      "performanceScore": 77.13,
+      "gap": 65.13
     },
     {
       "teamId": "145",

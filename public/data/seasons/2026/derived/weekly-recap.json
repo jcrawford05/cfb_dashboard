@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T04:24:14.793Z",
+  "generatedAt": "2026-12-05T17:15:59.012Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -393,15 +393,15 @@
         },
         {
           "category": "closest-game",
-          "gameId": "cfbd-401869535",
+          "gameId": "cfbd-401869533",
           "teamId": null,
-          "description": "Jacksonville State at Liberty finished with a 3-point margin."
+          "description": "Texas Tech at Utah finished with a 1-point margin."
         },
         {
           "category": "highest-scoring",
-          "gameId": "cfbd-401869546",
+          "gameId": "cfbd-401869533",
           "teamId": null,
-          "description": "Louisiana Tech and Georgia Southern combined for 58 points."
+          "description": "Texas Tech and Utah combined for 67 points."
         },
         {
           "category": "largest-margin",

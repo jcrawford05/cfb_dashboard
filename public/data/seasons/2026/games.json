@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T04:24:14.793Z",
+  "generatedAt": "2026-12-05T17:15:59.012Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -13348,9 +13348,9 @@
       "awayId": "2641",
       "homeName": "Utah",
       "awayName": "Texas Tech",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 34,
+      "awayScore": 33,
+      "status": "final",
       "venue": "AT&T Stadium",
       "neutralSite": true
     },
@@ -13416,9 +13416,9 @@
       "awayId": "21",
       "homeName": "Boise State",
       "awayName": "San Diego State",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 28,
+      "awayScore": 17,
+      "status": "final",
       "venue": "Albertsons Stadium",
       "neutralSite": false
     },
@@ -15337,9 +15337,9 @@
       "awayId": "2449",
       "homeName": "New Mexico",
       "awayName": "North Dakota State",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 30,
+      "awayScore": 27,
+      "status": "final",
       "venue": "University Stadium (NM)",
       "neutralSite": false
     }
