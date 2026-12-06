@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T03:57:54.239Z",
+  "generatedAt": "2026-12-06T17:13:03.022Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -14,7 +14,7 @@
     ],
     "coverage": "FBS",
     "requestCount": 7,
-    "contentHash": "4f7c80011a65a32f26e059b3bbe776fbbbfdf1265049475802235f7828386acc",
+    "contentHash": "7c3065039dc9b701504d9b6e2b42ee211af5d4a39cfbefc5c46bff105a7e2ab7",
     "files": [
       "conferences.json",
       "seasons/2026/derived/playoff-picture.json",

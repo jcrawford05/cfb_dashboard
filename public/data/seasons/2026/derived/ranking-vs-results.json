@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T03:57:54.239Z",
+  "generatedAt": "2026-12-06T17:13:03.022Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -48,16 +48,16 @@
       "gap": -9.26
     },
     {
-      "teamId": "2390",
-      "teamName": "Miami",
+      "teamId": "154",
+      "teamName": "Wake Forest",
       "rank": 4,
       "rankPercentile": 88,
-      "winPercentage": 0.85,
-      "scheduleStrength": 0.64,
-      "pointDifferential": 21.69,
-      "pointDifferentialPercentile": 98.73,
-      "performanceScore": 82.67,
-      "gap": -5.33
+      "winPercentage": 0.92,
+      "scheduleStrength": 0.55,
+      "pointDifferential": 25.92,
+      "pointDifferentialPercentile": 99.16,
+      "performanceScore": 83.17,
+      "gap": -4.83
     },
     {
       "teamId": "251",
@@ -72,64 +72,64 @@
       "gap": -6.28
     },
     {
-      "teamId": "2633",
-      "teamName": "Tennessee",
+      "teamId": "2390",
+      "teamName": "Miami",
       "rank": 6,
       "rankPercentile": 80,
+      "winPercentage": 0.85,
+      "scheduleStrength": 0.64,
+      "pointDifferential": 21.69,
+      "pointDifferentialPercentile": 98.73,
+      "performanceScore": 82.67,
+      "gap": 2.67
+    },
+    {
+      "teamId": "2633",
+      "teamName": "Tennessee",
+      "rank": 7,
+      "rankPercentile": 76,
       "winPercentage": 0.83,
       "scheduleStrength": 0.53,
       "pointDifferential": 16.58,
       "pointDifferentialPercentile": 94.94,
       "performanceScore": 77.71,
-      "gap": -2.29
+      "gap": 1.71
     },
     {
-      "teamId": "154",
-      "teamName": "Wake Forest",
-      "rank": 7,
-      "rankPercentile": 76,
-      "winPercentage": 0.92,
-      "scheduleStrength": 0.55,
-      "pointDifferential": 25.92,
-      "pointDifferentialPercentile": 99.16,
-      "performanceScore": 83.17,
-      "gap": 7.17
+      "teamId": "84",
+      "teamName": "Indiana",
+      "rank": 8,
+      "rankPercentile": 72,
+      "winPercentage": 0.85,
+      "scheduleStrength": 0.56,
+      "pointDifferential": 17.54,
+      "pointDifferentialPercentile": 96.62,
+      "performanceScore": 79.63,
+      "gap": 7.63
     },
     {
       "teamId": "2641",
       "teamName": "Texas Tech",
-      "rank": 8,
-      "rankPercentile": 72,
+      "rank": 9,
+      "rankPercentile": 68,
       "winPercentage": 0.85,
       "scheduleStrength": 0.58,
       "pointDifferential": 13.54,
       "pointDifferentialPercentile": 92.83,
       "performanceScore": 79.09,
-      "gap": 7.09
+      "gap": 11.09
     },
     {
       "teamId": "252",
       "teamName": "BYU",
-      "rank": 9,
-      "rankPercentile": 68,
+      "rank": 10,
+      "rankPercentile": 64,
       "winPercentage": 0.83,
       "scheduleStrength": 0.55,
       "pointDifferential": 13,
       "pointDifferentialPercentile": 91.98,
       "performanceScore": 77.43,
-      "gap": 9.43
-    },
-    {
-      "teamId": "84",
-      "teamName": "Indiana",
-      "rank": 10,
-      "rankPercentile": 64,
-      "winPercentage": 0.83,
-      "scheduleStrength": 0.55,
-      "pointDifferential": 18.17,
-      "pointDifferentialPercentile": 97.05,
-      "performanceScore": 78.95,
-      "gap": 14.95
+      "gap": 13.43
     },
     {
       "teamId": "2294",
@@ -149,11 +149,11 @@
       "rank": 12,
       "rankPercentile": 56,
       "winPercentage": 0.75,
-      "scheduleStrength": 0.63,
+      "scheduleStrength": 0.62,
       "pointDifferential": 9.08,
-      "pointDifferentialPercentile": 82.7,
-      "performanceScore": 73.71,
-      "gap": 17.71
+      "pointDifferentialPercentile": 83.12,
+      "performanceScore": 73.54,
+      "gap": 17.54
     },
     {
       "teamId": "333",
@@ -184,12 +184,12 @@
       "teamName": "UCLA",
       "rank": 15,
       "rankPercentile": 44,
-      "winPercentage": 0.83,
-      "scheduleStrength": 0.5,
-      "pointDifferential": 12.17,
-      "pointDifferentialPercentile": 89.87,
-      "performanceScore": 75.3,
-      "gap": 31.3
+      "winPercentage": 0.77,
+      "scheduleStrength": 0.53,
+      "pointDifferential": 10.46,
+      "pointDifferentialPercentile": 86.08,
+      "performanceScore": 72.49,
+      "gap": 28.49
     },
     {
       "teamId": "248",
@@ -235,57 +235,57 @@
       "winPercentage": 0.67,
       "scheduleStrength": 0.54,
       "pointDifferential": 4.67,
-      "pointDifferentialPercentile": 74.47,
-      "performanceScore": 65.21,
-      "gap": 37.21
-    },
-    {
-      "teamId": "194",
-      "teamName": "Ohio State",
-      "rank": 20,
-      "rankPercentile": 24,
-      "winPercentage": 0.67,
-      "scheduleStrength": 0.59,
-      "pointDifferential": 17.25,
-      "pointDifferentialPercentile": 95.78,
-      "performanceScore": 73.1,
-      "gap": 49.1
+      "pointDifferentialPercentile": 74.68,
+      "performanceScore": 65.27,
+      "gap": 37.27
     },
     {
       "teamId": "2483",
       "teamName": "Oregon",
-      "rank": 21,
-      "rankPercentile": 20,
+      "rank": 20,
+      "rankPercentile": 24,
       "winPercentage": 0.67,
       "scheduleStrength": 0.62,
       "pointDifferential": 13.67,
       "pointDifferentialPercentile": 93.25,
       "performanceScore": 73.24,
-      "gap": 53.24
-    },
-    {
-      "teamId": "2335",
-      "teamName": "Liberty",
-      "rank": 22,
-      "rankPercentile": 16,
-      "winPercentage": 0.85,
-      "scheduleStrength": 0.44,
-      "pointDifferential": 18,
-      "pointDifferentialPercentile": 96.62,
-      "performanceScore": 76.03,
-      "gap": 60.03
+      "gap": 49.24
     },
     {
       "teamId": "68",
       "teamName": "Boise State",
-      "rank": 23,
-      "rankPercentile": 12,
+      "rank": 21,
+      "rankPercentile": 20,
       "winPercentage": 0.85,
       "scheduleStrength": 0.54,
       "pointDifferential": 12.23,
       "pointDifferentialPercentile": 90.51,
       "performanceScore": 77.2,
-      "gap": 65.2
+      "gap": 57.2
+    },
+    {
+      "teamId": "194",
+      "teamName": "Ohio State",
+      "rank": 22,
+      "rankPercentile": 16,
+      "winPercentage": 0.67,
+      "scheduleStrength": 0.59,
+      "pointDifferential": 17.25,
+      "pointDifferentialPercentile": 95.78,
+      "performanceScore": 73.1,
+      "gap": 57.1
+    },
+    {
+      "teamId": "2",
+      "teamName": "Auburn",
+      "rank": 23,
+      "rankPercentile": 12,
+      "winPercentage": 0.67,
+      "scheduleStrength": 0.58,
+      "pointDifferential": 5.25,
+      "pointDifferentialPercentile": 76.58,
+      "performanceScore": 67.04,
+      "gap": 55.04
     },
     {
       "teamId": "145",
@@ -295,21 +295,21 @@
       "winPercentage": 0.67,
       "scheduleStrength": 0.59,
       "pointDifferential": 10.75,
-      "pointDifferentialPercentile": 86.29,
-      "performanceScore": 70.25,
-      "gap": 62.25
+      "pointDifferentialPercentile": 86.71,
+      "performanceScore": 70.38,
+      "gap": 62.38
     },
     {
-      "teamId": "2",
-      "teamName": "Auburn",
+      "teamId": "167",
+      "teamName": "New Mexico",
       "rank": 25,
       "rankPercentile": 4,
-      "winPercentage": 0.67,
-      "scheduleStrength": 0.58,
-      "pointDifferential": 5.25,
-      "pointDifferentialPercentile": 76.58,
-      "performanceScore": 67.04,
-      "gap": 63.04
+      "winPercentage": 0.85,
+      "scheduleStrength": 0.53,
+      "pointDifferential": 18.62,
+      "pointDifferentialPercentile": 97.89,
+      "performanceScore": 79.11,
+      "gap": 75.11
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T03:57:54.239Z",
+  "generatedAt": "2026-12-06T17:13:03.022Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -13331,9 +13331,9 @@
       "awayId": "249",
       "homeName": "UTSA",
       "awayName": "North Texas",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 39,
+      "awayScore": 38,
+      "status": "final",
       "venue": "Alamodome",
       "neutralSite": false
     },
@@ -13365,9 +13365,9 @@
       "awayId": "26",
       "homeName": "Indiana",
       "awayName": "UCLA",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 31,
+      "awayScore": 21,
+      "status": "final",
       "venue": "Lucas Oil Stadium",
       "neutralSite": true
     },

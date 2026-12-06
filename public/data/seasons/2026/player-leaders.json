@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T03:57:54.239Z",
+  "generatedAt": "2026-12-06T17:13:03.022Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -132,20 +132,20 @@
       "value": 1460
     },
     {
+      "playerId": "4911971",
+      "name": "Jahiem White",
+      "teamId": "249",
+      "category": "rushing",
+      "stat": "YDS",
+      "value": 1449
+    },
+    {
       "playerId": "5088888",
       "name": "Torrance Burgess Jr.",
       "teamId": "326",
       "category": "rushing",
       "stat": "YDS",
       "value": 1428
-    },
-    {
-      "playerId": "4911971",
-      "name": "Jahiem White",
-      "teamId": "249",
-      "category": "rushing",
-      "stat": "YDS",
-      "value": 1415
     },
     {
       "playerId": "5222671",
@@ -204,6 +204,14 @@
       "value": 1332
     },
     {
+      "playerId": "5146735",
+      "name": "Charlie Becker",
+      "teamId": "84",
+      "category": "receiving",
+      "stat": "YDS",
+      "value": 1293
+    },
+    {
       "playerId": "4691315",
       "name": "Umari Hatcher",
       "teamId": "183",
@@ -218,14 +226,6 @@
       "category": "receiving",
       "stat": "YDS",
       "value": 1272
-    },
-    {
-      "playerId": "5146735",
-      "name": "Charlie Becker",
-      "teamId": "84",
-      "category": "receiving",
-      "stat": "YDS",
-      "value": 1246
     },
     {
       "playerId": "5159175",
