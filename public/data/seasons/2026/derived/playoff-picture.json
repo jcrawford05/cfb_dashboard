@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T21:54:29.589Z",
+  "generatedAt": "2026-12-06T03:57:54.239Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -14,13 +14,13 @@
     {
       "teamId": "61",
       "rank": 1,
-      "wins": 11,
+      "wins": 12,
       "losses": 1,
       "ties": 0,
       "conference": "SEC",
-      "remainingGames": 1,
-      "rankedOpponentsRemaining": 1,
-      "remainingStrength": 0.83,
+      "remainingGames": 0,
+      "rankedOpponentsRemaining": 0,
+      "remainingStrength": null,
       "recentForm": "WWWWW"
     },
     {
@@ -39,13 +39,13 @@
       "teamId": "251",
       "rank": 3,
       "wins": 10,
-      "losses": 2,
+      "losses": 3,
       "ties": 0,
       "conference": "SEC",
-      "remainingGames": 1,
-      "rankedOpponentsRemaining": 1,
-      "remainingStrength": 0.92,
-      "recentForm": "WWWWW"
+      "remainingGames": 0,
+      "rankedOpponentsRemaining": 0,
+      "remainingStrength": null,
+      "recentForm": "LWWWW"
     },
     {
       "teamId": "87",

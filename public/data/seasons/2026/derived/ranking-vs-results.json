@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T21:54:29.589Z",
+  "generatedAt": "2026-12-06T03:57:54.239Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -17,11 +17,11 @@
       "rank": 1,
       "rankPercentile": 100,
       "winPercentage": 0.92,
-      "scheduleStrength": 0.55,
-      "pointDifferential": 30.17,
+      "scheduleStrength": 0.57,
+      "pointDifferential": 29.15,
       "pointDifferentialPercentile": 100,
-      "performanceScore": 83.17,
-      "gap": -16.83
+      "performanceScore": 84.02,
+      "gap": -15.98
     },
     {
       "teamId": "254",
@@ -64,12 +64,12 @@
       "teamName": "Texas",
       "rank": 5,
       "rankPercentile": 84,
-      "winPercentage": 0.83,
-      "scheduleStrength": 0.64,
-      "pointDifferential": 14.67,
-      "pointDifferentialPercentile": 94.51,
-      "performanceScore": 80.89,
-      "gap": -3.11
+      "winPercentage": 0.77,
+      "scheduleStrength": 0.66,
+      "pointDifferential": 12.23,
+      "pointDifferentialPercentile": 90.51,
+      "performanceScore": 77.72,
+      "gap": -6.28
     },
     {
       "teamId": "2633",
@@ -77,11 +77,11 @@
       "rank": 6,
       "rankPercentile": 80,
       "winPercentage": 0.83,
-      "scheduleStrength": 0.54,
+      "scheduleStrength": 0.53,
       "pointDifferential": 16.58,
       "pointDifferentialPercentile": 94.94,
-      "performanceScore": 78.01,
-      "gap": -1.99
+      "performanceScore": 77.71,
+      "gap": -2.29
     },
     {
       "teamId": "154",
@@ -103,9 +103,9 @@
       "winPercentage": 0.85,
       "scheduleStrength": 0.58,
       "pointDifferential": 13.54,
-      "pointDifferentialPercentile": 92.41,
-      "performanceScore": 78.97,
-      "gap": 6.97
+      "pointDifferentialPercentile": 92.83,
+      "performanceScore": 79.09,
+      "gap": 7.09
     },
     {
       "teamId": "252",
@@ -115,9 +115,9 @@
       "winPercentage": 0.83,
       "scheduleStrength": 0.55,
       "pointDifferential": 13,
-      "pointDifferentialPercentile": 91.56,
-      "performanceScore": 77.3,
-      "gap": 9.3
+      "pointDifferentialPercentile": 91.98,
+      "performanceScore": 77.43,
+      "gap": 9.43
     },
     {
       "teamId": "84",
@@ -175,9 +175,9 @@
       "winPercentage": 0.75,
       "scheduleStrength": 0.56,
       "pointDifferential": 13,
-      "pointDifferentialPercentile": 91.56,
-      "performanceScore": 74.27,
-      "gap": 26.27
+      "pointDifferentialPercentile": 91.98,
+      "performanceScore": 74.39,
+      "gap": 26.39
     },
     {
       "teamId": "26",
@@ -209,11 +209,11 @@
       "rank": 17,
       "rankPercentile": 36,
       "winPercentage": 0.67,
-      "scheduleStrength": 0.61,
+      "scheduleStrength": 0.6,
       "pointDifferential": 4.75,
       "pointDifferentialPercentile": 75.32,
-      "performanceScore": 67.56,
-      "gap": 31.56
+      "performanceScore": 67.26,
+      "gap": 31.26
     },
     {
       "teamId": "57",
@@ -221,11 +221,11 @@
       "rank": 18,
       "rankPercentile": 32,
       "winPercentage": 0.67,
-      "scheduleStrength": 0.66,
+      "scheduleStrength": 0.65,
       "pointDifferential": 6.17,
       "pointDifferentialPercentile": 77.22,
-      "performanceScore": 69.63,
-      "gap": 37.63
+      "performanceScore": 69.33,
+      "gap": 37.33
     },
     {
       "teamId": "264",
@@ -245,11 +245,11 @@
       "rank": 20,
       "rankPercentile": 24,
       "winPercentage": 0.67,
-      "scheduleStrength": 0.6,
+      "scheduleStrength": 0.59,
       "pointDifferential": 17.25,
       "pointDifferentialPercentile": 95.78,
-      "performanceScore": 73.4,
-      "gap": 49.4
+      "performanceScore": 73.1,
+      "gap": 49.1
     },
     {
       "teamId": "2483",
@@ -259,9 +259,9 @@
       "winPercentage": 0.67,
       "scheduleStrength": 0.62,
       "pointDifferential": 13.67,
-      "pointDifferentialPercentile": 92.83,
-      "performanceScore": 73.11,
-      "gap": 53.11
+      "pointDifferentialPercentile": 93.25,
+      "performanceScore": 73.24,
+      "gap": 53.24
     },
     {
       "teamId": "2335",
@@ -283,9 +283,9 @@
       "winPercentage": 0.85,
       "scheduleStrength": 0.54,
       "pointDifferential": 12.23,
-      "pointDifferentialPercentile": 90.3,
-      "performanceScore": 77.13,
-      "gap": 65.13
+      "pointDifferentialPercentile": 90.51,
+      "performanceScore": 77.2,
+      "gap": 65.2
     },
     {
       "teamId": "145",

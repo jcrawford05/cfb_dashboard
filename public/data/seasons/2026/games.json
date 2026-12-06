@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-05T21:54:29.589Z",
+  "generatedAt": "2026-12-06T03:57:54.239Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -13433,9 +13433,9 @@
       "awayId": "251",
       "homeName": "Georgia",
       "awayName": "Texas",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 34,
+      "awayScore": 17,
+      "status": "final",
       "venue": "Mercedes-Benz Stadium",
       "neutralSite": true
     },
