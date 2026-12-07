@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T17:13:03.022Z",
+  "generatedAt": "2026-12-07T21:56:21.411Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -47,9 +47,9 @@
     {
       "teamId": "12",
       "completedScore": 0.56,
-      "remainingScore": null,
+      "remainingScore": 0.58,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -87,25 +87,25 @@
     {
       "teamId": "135",
       "completedScore": 0.56,
-      "remainingScore": null,
+      "remainingScore": 0.5,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
       "teamId": "142",
       "completedScore": 0.58,
-      "remainingScore": null,
+      "remainingScore": 0.5,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
       "teamId": "145",
       "completedScore": 0.59,
-      "remainingScore": null,
+      "remainingScore": 0.75,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -127,17 +127,17 @@
     {
       "teamId": "150",
       "completedScore": 0.55,
-      "remainingScore": null,
+      "remainingScore": 0.75,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
       "teamId": "151",
       "completedScore": 0.47,
-      "remainingScore": null,
+      "remainingScore": 0.5,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -151,9 +151,9 @@
     {
       "teamId": "153",
       "completedScore": 0.61,
-      "remainingScore": null,
+      "remainingScore": 0.5,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -175,9 +175,9 @@
     {
       "teamId": "158",
       "completedScore": 0.57,
-      "remainingScore": null,
+      "remainingScore": 0.67,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -215,9 +215,9 @@
     {
       "teamId": "167",
       "completedScore": 0.53,
-      "remainingScore": null,
+      "remainingScore": 0.85,
       "completedSample": 13,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -239,9 +239,9 @@
     {
       "teamId": "193",
       "completedScore": 0.5,
-      "remainingScore": null,
+      "remainingScore": 0.5,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -255,25 +255,25 @@
     {
       "teamId": "195",
       "completedScore": 0.47,
-      "remainingScore": null,
+      "remainingScore": 0.77,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
       "teamId": "197",
       "completedScore": 0.52,
-      "remainingScore": null,
+      "remainingScore": 0.67,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
       "teamId": "2",
       "completedScore": 0.58,
-      "remainingScore": null,
+      "remainingScore": 0.67,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -287,9 +287,9 @@
     {
       "teamId": "2005",
       "completedScore": 0.52,
-      "remainingScore": null,
+      "remainingScore": 0.85,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -303,9 +303,9 @@
     {
       "teamId": "201",
       "completedScore": 0.6,
-      "remainingScore": null,
+      "remainingScore": 0.67,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -327,17 +327,17 @@
     {
       "teamId": "202",
       "completedScore": 0.44,
-      "remainingScore": null,
+      "remainingScore": 0.5,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
       "teamId": "2026",
       "completedScore": 0.41,
-      "remainingScore": null,
+      "remainingScore": 0.58,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -359,9 +359,9 @@
     {
       "teamId": "204",
       "completedScore": 0.52,
-      "remainingScore": null,
+      "remainingScore": 0.58,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -399,9 +399,9 @@
     {
       "teamId": "2084",
       "completedScore": 0.55,
-      "remainingScore": null,
+      "remainingScore": 0.62,
       "completedSample": 13,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -415,9 +415,9 @@
     {
       "teamId": "21",
       "completedScore": 0.55,
-      "remainingScore": null,
+      "remainingScore": 0.67,
       "completedSample": 13,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -439,17 +439,17 @@
     {
       "teamId": "2116",
       "completedScore": 0.52,
-      "remainingScore": null,
+      "remainingScore": 0.5,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
       "teamId": "2117",
       "completedScore": 0.55,
-      "remainingScore": null,
+      "remainingScore": 0.58,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -463,17 +463,17 @@
     {
       "teamId": "213",
       "completedScore": 0.51,
-      "remainingScore": null,
+      "remainingScore": 0.67,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
       "teamId": "2132",
       "completedScore": 0.64,
-      "remainingScore": null,
+      "remainingScore": 0.75,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -543,9 +543,9 @@
     {
       "teamId": "221",
       "completedScore": 0.46,
-      "remainingScore": null,
+      "remainingScore": 0.75,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -567,9 +567,9 @@
     {
       "teamId": "2226",
       "completedScore": 0.51,
-      "remainingScore": null,
+      "remainingScore": 0.58,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -631,9 +631,9 @@
     {
       "teamId": "228",
       "completedScore": 0.51,
-      "remainingScore": null,
+      "remainingScore": 0.67,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -647,9 +647,9 @@
     {
       "teamId": "2294",
       "completedScore": 0.52,
-      "remainingScore": null,
+      "remainingScore": 0.83,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -711,9 +711,9 @@
     {
       "teamId": "2335",
       "completedScore": 0.44,
-      "remainingScore": null,
+      "remainingScore": 0.85,
       "completedSample": 13,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -727,17 +727,17 @@
     {
       "teamId": "2348",
       "completedScore": 0.46,
-      "remainingScore": null,
+      "remainingScore": 0.67,
       "completedSample": 13,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
       "teamId": "235",
       "completedScore": 0.51,
-      "remainingScore": null,
+      "remainingScore": 0.69,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -783,33 +783,33 @@
     {
       "teamId": "239",
       "completedScore": 0.6,
-      "remainingScore": null,
+      "remainingScore": 0.58,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
       "teamId": "2390",
       "completedScore": 0.64,
-      "remainingScore": null,
+      "remainingScore": 0.85,
       "completedSample": 13,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
       "teamId": "2393",
       "completedScore": 0.44,
-      "remainingScore": null,
+      "remainingScore": 0.58,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
       "teamId": "24",
       "completedScore": 0.59,
-      "remainingScore": null,
+      "remainingScore": 0.58,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -879,9 +879,9 @@
     {
       "teamId": "2439",
       "completedScore": 0.51,
-      "remainingScore": null,
+      "remainingScore": 0.46,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -911,9 +911,9 @@
     {
       "teamId": "2449",
       "completedScore": 0.5,
-      "remainingScore": null,
+      "remainingScore": 0.67,
       "completedSample": 13,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -983,25 +983,25 @@
     {
       "teamId": "248",
       "completedScore": 0.62,
-      "remainingScore": null,
+      "remainingScore": 0.67,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
       "teamId": "2483",
       "completedScore": 0.62,
-      "remainingScore": null,
+      "remainingScore": 0.75,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
       "teamId": "249",
       "completedScore": 0.56,
-      "remainingScore": null,
+      "remainingScore": 0.69,
       "completedSample": 13,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -1039,17 +1039,17 @@
     {
       "teamId": "251",
       "completedScore": 0.66,
-      "remainingScore": null,
+      "remainingScore": 0.85,
       "completedSample": 13,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
       "teamId": "252",
       "completedScore": 0.55,
-      "remainingScore": null,
+      "remainingScore": 0.85,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -1119,17 +1119,17 @@
     {
       "teamId": "256",
       "completedScore": 0.5,
-      "remainingScore": null,
+      "remainingScore": 0.5,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
       "teamId": "2567",
       "completedScore": 0.58,
-      "remainingScore": null,
+      "remainingScore": 0.77,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -1159,17 +1159,17 @@
     {
       "teamId": "2579",
       "completedScore": 0.58,
-      "remainingScore": null,
+      "remainingScore": 0.58,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
       "teamId": "258",
       "completedScore": 0.51,
-      "remainingScore": null,
+      "remainingScore": 0.58,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -1183,17 +1183,17 @@
     {
       "teamId": "259",
       "completedScore": 0.44,
-      "remainingScore": null,
+      "remainingScore": 0.55,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
       "teamId": "26",
       "completedScore": 0.53,
-      "remainingScore": null,
+      "remainingScore": 0.58,
       "completedSample": 13,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -1239,9 +1239,9 @@
     {
       "teamId": "2633",
       "completedScore": 0.53,
-      "remainingScore": null,
+      "remainingScore": 0.83,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -1263,9 +1263,9 @@
     {
       "teamId": "2636",
       "completedScore": 0.56,
-      "remainingScore": null,
+      "remainingScore": 0.75,
       "completedSample": 13,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -1279,9 +1279,9 @@
     {
       "teamId": "264",
       "completedScore": 0.54,
-      "remainingScore": null,
+      "remainingScore": 0.5,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -1295,9 +1295,9 @@
     {
       "teamId": "2641",
       "completedScore": 0.58,
-      "remainingScore": null,
+      "remainingScore": 0.85,
       "completedSample": 13,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -1311,9 +1311,9 @@
     {
       "teamId": "2649",
       "completedScore": 0.48,
-      "remainingScore": null,
+      "remainingScore": 0.69,
       "completedSample": 13,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -1335,9 +1335,9 @@
     {
       "teamId": "2655",
       "completedScore": 0.49,
-      "remainingScore": null,
+      "remainingScore": 0.58,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -1383,9 +1383,9 @@
     {
       "teamId": "2711",
       "completedScore": 0.51,
-      "remainingScore": null,
+      "remainingScore": 0.58,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -1415,17 +1415,17 @@
     {
       "teamId": "275",
       "completedScore": 0.57,
-      "remainingScore": null,
+      "remainingScore": 0.67,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
       "teamId": "2751",
       "completedScore": 0.46,
-      "remainingScore": null,
+      "remainingScore": 0.5,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -1447,9 +1447,9 @@
     {
       "teamId": "276",
       "completedScore": 0.46,
-      "remainingScore": null,
+      "remainingScore": 0.5,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -1471,9 +1471,9 @@
     {
       "teamId": "278",
       "completedScore": 0.45,
-      "remainingScore": null,
+      "remainingScore": 0.58,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -1519,9 +1519,9 @@
     {
       "teamId": "290",
       "completedScore": 0.58,
-      "remainingScore": null,
+      "remainingScore": 0.85,
       "completedSample": 13,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -1551,9 +1551,9 @@
     {
       "teamId": "30",
       "completedScore": 0.62,
-      "remainingScore": null,
+      "remainingScore": 0.67,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -1575,9 +1575,9 @@
     {
       "teamId": "309",
       "completedScore": 0.47,
-      "remainingScore": null,
+      "remainingScore": 0.77,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -1615,9 +1615,9 @@
     {
       "teamId": "326",
       "completedScore": 0.56,
-      "remainingScore": null,
+      "remainingScore": 0.67,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -1639,17 +1639,17 @@
     {
       "teamId": "333",
       "completedScore": 0.6,
-      "remainingScore": null,
+      "remainingScore": 0.5,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
       "teamId": "338",
       "completedScore": 0.47,
-      "remainingScore": null,
+      "remainingScore": 0.58,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -1663,17 +1663,17 @@
     {
       "teamId": "349",
       "completedScore": 0.56,
-      "remainingScore": 0.45,
+      "remainingScore": 0.48,
       "completedSample": 11,
-      "remainingSample": 1,
+      "remainingSample": 2,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
       "teamId": "356",
       "completedScore": 0.55,
-      "remainingScore": null,
+      "remainingScore": 0.5,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -1703,9 +1703,9 @@
     {
       "teamId": "41",
       "completedScore": 0.48,
-      "remainingScore": null,
+      "remainingScore": 0.67,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -1719,9 +1719,9 @@
     {
       "teamId": "48",
       "completedScore": 0.47,
-      "remainingScore": null,
+      "remainingScore": 0.67,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -1751,17 +1751,17 @@
     {
       "teamId": "55",
       "completedScore": 0.51,
-      "remainingScore": null,
+      "remainingScore": 0.75,
       "completedSample": 13,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
       "teamId": "57",
       "completedScore": 0.65,
-      "remainingScore": null,
+      "remainingScore": 0.58,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -1783,9 +1783,9 @@
     {
       "teamId": "6",
       "completedScore": 0.53,
-      "remainingScore": null,
+      "remainingScore": 0.5,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -1807,17 +1807,17 @@
     {
       "teamId": "66",
       "completedScore": 0.61,
-      "remainingScore": null,
+      "remainingScore": 0.58,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
       "teamId": "68",
       "completedScore": 0.54,
-      "remainingScore": null,
+      "remainingScore": 0.77,
       "completedSample": 13,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -1831,9 +1831,9 @@
     {
       "teamId": "77",
       "completedScore": 0.57,
-      "remainingScore": null,
+      "remainingScore": 0.58,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -1855,9 +1855,9 @@
     {
       "teamId": "84",
       "completedScore": 0.56,
-      "remainingScore": null,
+      "remainingScore": 0.83,
       "completedSample": 13,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -1871,9 +1871,9 @@
     {
       "teamId": "9",
       "completedScore": 0.53,
-      "remainingScore": null,
+      "remainingScore": 0.67,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -1887,17 +1887,17 @@
     {
       "teamId": "96",
       "completedScore": 0.63,
-      "remainingScore": null,
+      "remainingScore": 0.58,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
       "teamId": "97",
       "completedScore": 0.56,
-      "remainingScore": null,
+      "remainingScore": 0.67,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -1911,9 +1911,9 @@
     {
       "teamId": "99",
       "completedScore": 0.62,
-      "remainingScore": null,
+      "remainingScore": 0.5,
       "completedSample": 12,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     }
   ]

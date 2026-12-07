@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-06T17:13:03.022Z",
+  "generatedAt": "2026-12-07T21:56:21.411Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -325,7 +325,7 @@
     },
     {
       "poll": "Playoff Committee Rankings",
-      "week": 14,
+      "week": 15,
       "seasonType": "regular",
       "entries": [
         {
@@ -341,32 +341,32 @@
           "points": 0
         },
         {
-          "teamId": "251",
-          "teamName": "Texas",
-          "rank": 3,
-          "points": 0
-        },
-        {
           "teamId": "87",
           "teamName": "Notre Dame",
-          "rank": 4,
-          "points": 0
-        },
-        {
-          "teamId": "2633",
-          "teamName": "Tennessee",
-          "rank": 5,
-          "points": 0
-        },
-        {
-          "teamId": "2390",
-          "teamName": "Miami",
-          "rank": 6,
+          "rank": 3,
           "points": 0
         },
         {
           "teamId": "154",
           "teamName": "Wake Forest",
+          "rank": 4,
+          "points": 0
+        },
+        {
+          "teamId": "251",
+          "teamName": "Texas",
+          "rank": 5,
+          "points": 0
+        },
+        {
+          "teamId": "2633",
+          "teamName": "Tennessee",
+          "rank": 6,
+          "points": 0
+        },
+        {
+          "teamId": "2390",
+          "teamName": "Miami",
           "rank": 7,
           "points": 0
         },
@@ -377,20 +377,20 @@
           "points": 0
         },
         {
+          "teamId": "84",
+          "teamName": "Indiana",
+          "rank": 9,
+          "points": 0
+        },
+        {
           "teamId": "2641",
           "teamName": "Texas Tech",
-          "rank": 9,
+          "rank": 10,
           "points": 0
         },
         {
           "teamId": "2294",
           "teamName": "Iowa",
-          "rank": 10,
-          "points": 0
-        },
-        {
-          "teamId": "84",
-          "teamName": "Indiana",
           "rank": 11,
           "points": 0
         },
@@ -407,14 +407,14 @@
           "points": 0
         },
         {
-          "teamId": "26",
-          "teamName": "UCLA",
+          "teamId": "201",
+          "teamName": "Oklahoma",
           "rank": 14,
           "points": 0
         },
         {
-          "teamId": "201",
-          "teamName": "Oklahoma",
+          "teamId": "26",
+          "teamName": "UCLA",
           "rank": 15,
           "points": 0
         },
