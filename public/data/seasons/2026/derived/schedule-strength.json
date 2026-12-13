@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T07:05:45.060Z",
+  "generatedAt": "2026-12-13T00:11:43.251Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -38,7 +38,7 @@
     },
     {
       "teamId": "119",
-      "completedScore": 0.43,
+      "completedScore": 0.41,
       "remainingScore": null,
       "completedSample": 2,
       "remainingSample": 0,
@@ -758,7 +758,7 @@
     },
     {
       "teamId": "238",
-      "completedScore": 0.63,
+      "completedScore": 0.62,
       "remainingScore": null,
       "completedSample": 12,
       "remainingSample": 0,
@@ -847,9 +847,9 @@
     {
       "teamId": "2426",
       "completedScore": 0.57,
-      "remainingScore": 0.55,
-      "completedSample": 11,
-      "remainingSample": 1,
+      "remainingScore": null,
+      "completedSample": 12,
+      "remainingSample": 0,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -1183,7 +1183,7 @@
     {
       "teamId": "259",
       "completedScore": 0.44,
-      "remainingScore": 0.55,
+      "remainingScore": 0.58,
       "completedSample": 12,
       "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
@@ -1334,7 +1334,7 @@
     },
     {
       "teamId": "2655",
-      "completedScore": 0.49,
+      "completedScore": 0.5,
       "remainingScore": 0.58,
       "completedSample": 12,
       "remainingSample": 1,
@@ -1478,7 +1478,7 @@
     },
     {
       "teamId": "2803",
-      "completedScore": 0.5,
+      "completedScore": 0.55,
       "remainingScore": null,
       "completedSample": 1,
       "remainingSample": 0,
@@ -1663,9 +1663,9 @@
     {
       "teamId": "349",
       "completedScore": 0.56,
-      "remainingScore": 0.48,
-      "completedSample": 11,
-      "remainingSample": 2,
+      "remainingScore": 0.5,
+      "completedSample": 12,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -1726,7 +1726,7 @@
     },
     {
       "teamId": "5",
-      "completedScore": 0.49,
+      "completedScore": 0.48,
       "remainingScore": null,
       "completedSample": 12,
       "remainingSample": 0,
@@ -1886,7 +1886,7 @@
     },
     {
       "teamId": "96",
-      "completedScore": 0.63,
+      "completedScore": 0.62,
       "remainingScore": 0.58,
       "completedSample": 12,
       "remainingSample": 1,

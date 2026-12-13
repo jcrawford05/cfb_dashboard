@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T07:05:45.060Z",
+  "generatedAt": "2026-12-13T00:11:43.251Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -414,6 +414,24 @@
     {
       "week": 15,
       "cards": [
+        {
+          "category": "closest-game",
+          "gameId": "cfbd-401862844",
+          "teamId": null,
+          "description": "Navy at Army finished with a 3-point margin."
+        },
+        {
+          "category": "highest-scoring",
+          "gameId": "cfbd-401862844",
+          "teamId": null,
+          "description": "Navy and Army combined for 51 points."
+        },
+        {
+          "category": "largest-margin",
+          "gameId": "cfbd-401862844",
+          "teamId": null,
+          "description": "Army won by 3 points."
+        },
         {
           "category": "ranking-mover",
           "gameId": null,

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T07:05:45.060Z",
+  "generatedAt": "2026-12-13T00:11:43.251Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -140,7 +140,7 @@
       "averageMargin": -31.5,
       "averagePointsFor": 12,
       "averagePointsAgainst": 43.5,
-      "opponentWinPercentage": 0.43
+      "opponentWinPercentage": 0.41
     },
     {
       "teamId": "12",
@@ -1536,7 +1536,7 @@
       "averageMargin": 17.2,
       "averagePointsFor": 39.4,
       "averagePointsAgainst": 22.2,
-      "opponentWinPercentage": 0.54
+      "opponentWinPercentage": 0.55
     },
     {
       "teamId": "2026",
@@ -3548,12 +3548,19 @@
       "averageMargin": -9.6,
       "averagePointsFor": 27.4,
       "averagePointsAgainst": 37,
-      "opponentWinPercentage": 0.49
+      "opponentWinPercentage": 0.5
     },
     {
       "teamId": "2426",
       "sampleSize": 5,
       "results": [
+        {
+          "gameId": "cfbd-401862844",
+          "opponentId": "349",
+          "outcome": "L",
+          "pointsFor": 24,
+          "pointsAgainst": 27
+        },
         {
           "gameId": "cfbd-401862842",
           "opponentId": "2429",
@@ -3581,19 +3588,12 @@
           "outcome": "L",
           "pointsFor": 13,
           "pointsAgainst": 35
-        },
-        {
-          "gameId": "cfbd-401862810",
-          "opponentId": "249",
-          "outcome": "L",
-          "pointsFor": 39,
-          "pointsAgainst": 49
         }
       ],
-      "averageMargin": -3.8,
-      "averagePointsFor": 32,
-      "averagePointsAgainst": 35.8,
-      "opponentWinPercentage": 0.52
+      "averageMargin": -2.4,
+      "averagePointsFor": 29,
+      "averagePointsAgainst": 31.4,
+      "opponentWinPercentage": 0.51
     },
     {
       "teamId": "2428",
@@ -3655,7 +3655,7 @@
       "averageMargin": -9.8,
       "averagePointsFor": 19.8,
       "averagePointsAgainst": 29.6,
-      "opponentWinPercentage": 0.48
+      "opponentWinPercentage": 0.47
     },
     {
       "teamId": "2433",
@@ -6147,7 +6147,7 @@
       "averageMargin": -56,
       "averagePointsFor": 3,
       "averagePointsAgainst": 59,
-      "opponentWinPercentage": 0.5
+      "opponentWinPercentage": 0.55
     },
     {
       "teamId": "2815",
@@ -6829,6 +6829,13 @@
       "sampleSize": 5,
       "results": [
         {
+          "gameId": "cfbd-401862844",
+          "opponentId": "2426",
+          "outcome": "W",
+          "pointsFor": 27,
+          "pointsAgainst": 24
+        },
+        {
           "gameId": "cfbd-401862841",
           "opponentId": "242",
           "outcome": "W",
@@ -6855,19 +6862,12 @@
           "outcome": "L",
           "pointsFor": 22,
           "pointsAgainst": 49
-        },
-        {
-          "gameId": "cfbd-401862808",
-          "opponentId": "202",
-          "outcome": "W",
-          "pointsFor": 38,
-          "pointsAgainst": 35
         }
       ],
       "averageMargin": -2.6,
-      "averagePointsFor": 24.4,
-      "averagePointsAgainst": 27,
-      "opponentWinPercentage": 0.55
+      "averagePointsFor": 22.2,
+      "averagePointsAgainst": 24.8,
+      "opponentWinPercentage": 0.51
     },
     {
       "teamId": "356",
@@ -7859,7 +7859,7 @@
       "averageMargin": 23.8,
       "averagePointsFor": 36.6,
       "averagePointsAgainst": 12.8,
-      "opponentWinPercentage": 0.59
+      "opponentWinPercentage": 0.58
     },
     {
       "teamId": "9",
