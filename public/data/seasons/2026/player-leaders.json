@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T03:46:11.973Z",
+  "generatedAt": "2026-12-16T18:58:14.761Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -60,6 +60,14 @@
       "value": 3329
     },
     {
+      "playerId": "4801307",
+      "name": "Tayven Jackson",
+      "teamId": "249",
+      "category": "passing",
+      "stat": "YDS",
+      "value": 3327
+    },
+    {
       "playerId": "5165807",
       "name": "Marcus Stokes",
       "teamId": "235",
@@ -84,14 +92,6 @@
       "value": 3248
     },
     {
-      "playerId": "5082330",
-      "name": "John Alan Richter",
-      "teamId": "2649",
-      "category": "passing",
-      "stat": "YDS",
-      "value": 3153
-    },
-    {
       "playerId": "5219258",
       "name": "Aiden Flora",
       "teamId": "66",
@@ -106,6 +106,14 @@
       "category": "rushing",
       "stat": "YDS",
       "value": 1687
+    },
+    {
+      "playerId": "4911971",
+      "name": "Jahiem White",
+      "teamId": "249",
+      "category": "rushing",
+      "stat": "YDS",
+      "value": 1601
     },
     {
       "playerId": "5146712",
@@ -130,14 +138,6 @@
       "category": "rushing",
       "stat": "YDS",
       "value": 1460
-    },
-    {
-      "playerId": "4911971",
-      "name": "Jahiem White",
-      "teamId": "249",
-      "category": "rushing",
-      "stat": "YDS",
-      "value": 1449
     },
     {
       "playerId": "5088888",
