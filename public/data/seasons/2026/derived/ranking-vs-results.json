@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T05:38:10.454Z",
+  "generatedAt": "2026-12-16T03:46:11.973Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -295,9 +295,9 @@
       "winPercentage": 0.67,
       "scheduleStrength": 0.59,
       "pointDifferential": 10.75,
-      "pointDifferentialPercentile": 86.71,
-      "performanceScore": 70.38,
-      "gap": 62.38
+      "pointDifferentialPercentile": 87.13,
+      "performanceScore": 70.51,
+      "gap": 62.51
     },
     {
       "teamId": "167",
