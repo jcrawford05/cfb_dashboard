@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-16T18:58:14.761Z",
+  "generatedAt": "2026-12-17T15:09:00.873Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -211,9 +211,9 @@
       "winPercentage": 0.67,
       "scheduleStrength": 0.6,
       "pointDifferential": 4.75,
-      "pointDifferentialPercentile": 75.32,
-      "performanceScore": 67.26,
-      "gap": 31.26
+      "pointDifferentialPercentile": 74.89,
+      "performanceScore": 67.14,
+      "gap": 31.14
     },
     {
       "teamId": "57",
@@ -235,9 +235,9 @@
       "winPercentage": 0.67,
       "scheduleStrength": 0.54,
       "pointDifferential": 4.67,
-      "pointDifferentialPercentile": 74.68,
-      "performanceScore": 65.27,
-      "gap": 37.27
+      "pointDifferentialPercentile": 74.26,
+      "performanceScore": 65.15,
+      "gap": 37.15
     },
     {
       "teamId": "2483",
