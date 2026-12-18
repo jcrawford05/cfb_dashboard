@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T15:09:00.873Z",
+  "generatedAt": "2026-12-18T23:43:45.749Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -862,20 +862,6 @@
       "rankedTeamId": "26",
       "winnerPregameRank": null,
       "loserPregameRank": 15,
-      "rankGap": null,
-      "trigger": "unranked-over-ranked"
-    },
-    {
-      "gameId": "cfbd-401874406",
-      "week": 1,
-      "seasonType": "postseason",
-      "state": "watch",
-      "winnerId": null,
-      "loserId": null,
-      "challengerId": "2132",
-      "rankedTeamId": "333",
-      "winnerPregameRank": null,
-      "loserPregameRank": 13,
       "rankGap": null,
       "trigger": "unranked-over-ranked"
     },

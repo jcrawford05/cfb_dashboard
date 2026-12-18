@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T15:09:00.873Z",
+  "generatedAt": "2026-12-18T23:43:45.749Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -11,6 +11,14 @@
     "Top 10 per category: passing, rushing, receiving yards. No rate-stat leaders."
   ],
   "data": [
+    {
+      "playerId": "4869991",
+      "name": "Caden Veltkamp",
+      "teamId": "2226",
+      "category": "passing",
+      "stat": "YDS",
+      "value": 4011
+    },
     {
       "playerId": "5121169",
       "name": "Darian Mensah",
@@ -26,14 +34,6 @@
       "category": "passing",
       "stat": "YDS",
       "value": 3926
-    },
-    {
-      "playerId": "4869991",
-      "name": "Caden Veltkamp",
-      "teamId": "2226",
-      "category": "passing",
-      "stat": "YDS",
-      "value": 3723
     },
     {
       "playerId": "4801717",
@@ -148,6 +148,14 @@
       "value": 1428
     },
     {
+      "playerId": "5107875",
+      "name": "Cole Tabb",
+      "teamId": "2132",
+      "category": "rushing",
+      "stat": "YDS",
+      "value": 1371
+    },
+    {
       "playerId": "5222671",
       "name": "Jaylin Carter",
       "teamId": "235",
@@ -162,14 +170,6 @@
       "category": "rushing",
       "stat": "YDS",
       "value": 1339
-    },
-    {
-      "playerId": "4918103",
-      "name": "Cam Cook",
-      "teamId": "277",
-      "category": "rushing",
-      "stat": "YDS",
-      "value": 1258
     },
     {
       "playerId": "5079720",

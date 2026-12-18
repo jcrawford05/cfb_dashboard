@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-17T15:09:00.873Z",
+  "generatedAt": "2026-12-18T23:43:45.749Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -158,14 +158,14 @@
     {
       "teamId": "333",
       "rank": 13,
-      "wins": 9,
+      "wins": 10,
       "losses": 3,
       "ties": 0,
       "conference": "SEC",
-      "remainingGames": 1,
+      "remainingGames": 0,
       "rankedOpponentsRemaining": 0,
-      "remainingStrength": 0.5,
-      "recentForm": "LWWWW"
+      "remainingStrength": null,
+      "recentForm": "WLWWW"
     },
     {
       "teamId": "201",
