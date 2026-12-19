@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-18T23:43:45.749Z",
+  "generatedAt": "2026-12-19T18:28:06.867Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -15354,9 +15354,9 @@
       "awayId": "84",
       "homeName": "BYU",
       "awayName": "Indiana",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 31,
+      "awayScore": 21,
+      "status": "final",
       "venue": "LaVell Edwards Stadium",
       "neutralSite": false
     },
@@ -15410,6 +15410,23 @@
       "status": "scheduled",
       "venue": "Hard Rock Stadium",
       "neutralSite": false
+    },
+    {
+      "id": "cfbd-401874342",
+      "season": 2026,
+      "week": 1,
+      "seasonType": "postseason",
+      "startDate": "2027-01-01T21:00:00.000Z",
+      "startTimeTBD": false,
+      "homeId": "61",
+      "awayId": "252",
+      "homeName": "Georgia",
+      "awayName": "BYU",
+      "homeScore": null,
+      "awayScore": null,
+      "status": "scheduled",
+      "venue": "Mercedes-Benz Stadium",
+      "neutralSite": true
     },
     {
       "id": "cfbd-401874395",
