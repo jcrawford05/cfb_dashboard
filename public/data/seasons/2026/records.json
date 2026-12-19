@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T18:28:06.867Z",
+  "generatedAt": "2026-12-19T23:04:06.260Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -564,8 +564,8 @@
     },
     {
       "teamId": "2294",
-      "games": 12,
-      "wins": 10,
+      "games": 13,
+      "wins": 11,
       "losses": 2,
       "ties": 0
     },
@@ -1082,9 +1082,9 @@
     },
     {
       "teamId": "2633",
-      "games": 12,
+      "games": 13,
       "wins": 10,
-      "losses": 2,
+      "losses": 3,
       "ties": 0
     },
     {
