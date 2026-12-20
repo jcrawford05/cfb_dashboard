@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-19T23:04:06.260Z",
+  "generatedAt": "2026-12-20T01:56:40.283Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -15388,9 +15388,9 @@
       "awayId": "68",
       "homeName": "Texas",
       "awayName": "Boise State",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 44,
+      "awayScore": 18,
+      "status": "final",
       "venue": "DKR-Texas Memorial Stadium",
       "neutralSite": false
     },
