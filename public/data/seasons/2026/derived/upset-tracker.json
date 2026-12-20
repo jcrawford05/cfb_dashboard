@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T01:56:40.283Z",
+  "generatedAt": "2026-12-20T14:36:27.943Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -796,17 +796,45 @@
       "trigger": "unranked-over-ranked"
     },
     {
-      "gameId": "cfbd-401874298",
+      "gameId": "cfbd-401874299",
       "week": 1,
       "seasonType": "postseason",
       "state": "watch",
       "winnerId": null,
       "loserId": null,
-      "challengerId": "2641",
-      "rankedTeamId": "2390",
+      "challengerId": "2390",
+      "rankedTeamId": "254",
       "winnerPregameRank": null,
-      "loserPregameRank": 6,
-      "rankGap": 3,
+      "loserPregameRank": 2,
+      "rankGap": 4,
+      "trigger": "lower-ranked-over-higher-ranked"
+    },
+    {
+      "gameId": "cfbd-401874320",
+      "week": 1,
+      "seasonType": "postseason",
+      "state": "watch",
+      "winnerId": null,
+      "loserId": null,
+      "challengerId": "2294",
+      "rankedTeamId": "87",
+      "winnerPregameRank": null,
+      "loserPregameRank": 3,
+      "rankGap": 8,
+      "trigger": "lower-ranked-over-higher-ranked"
+    },
+    {
+      "gameId": "cfbd-401874321",
+      "week": 1,
+      "seasonType": "postseason",
+      "state": "watch",
+      "winnerId": null,
+      "loserId": null,
+      "challengerId": "251",
+      "rankedTeamId": "154",
+      "winnerPregameRank": null,
+      "loserPregameRank": 4,
+      "rankGap": 1,
       "trigger": "lower-ranked-over-higher-ranked"
     },
     {

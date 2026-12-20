@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T01:56:40.283Z",
+  "generatedAt": "2026-12-20T14:36:27.943Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -30,9 +30,9 @@
       "losses": 0,
       "ties": 0,
       "conference": "Big 12",
-      "remainingGames": 0,
-      "rankedOpponentsRemaining": 0,
-      "remainingStrength": null,
+      "remainingGames": 1,
+      "rankedOpponentsRemaining": 1,
+      "remainingStrength": 0.86,
       "recentForm": "WWWWW"
     },
     {
@@ -42,9 +42,9 @@
       "losses": 1,
       "ties": 0,
       "conference": "FBS Independents",
-      "remainingGames": 0,
-      "rankedOpponentsRemaining": 0,
-      "remainingStrength": null,
+      "remainingGames": 1,
+      "rankedOpponentsRemaining": 1,
+      "remainingStrength": 0.85,
       "recentForm": "WWWWW"
     },
     {
@@ -54,9 +54,9 @@
       "losses": 1,
       "ties": 0,
       "conference": "ACC",
-      "remainingGames": 0,
-      "rankedOpponentsRemaining": 0,
-      "remainingStrength": null,
+      "remainingGames": 1,
+      "rankedOpponentsRemaining": 1,
+      "remainingStrength": 0.79,
       "recentForm": "WWWWW"
     },
     {
@@ -66,9 +66,9 @@
       "losses": 3,
       "ties": 0,
       "conference": "SEC",
-      "remainingGames": 0,
-      "rankedOpponentsRemaining": 0,
-      "remainingStrength": null,
+      "remainingGames": 1,
+      "rankedOpponentsRemaining": 1,
+      "remainingStrength": 0.92,
       "recentForm": "WLWWW"
     },
     {
@@ -86,14 +86,14 @@
     {
       "teamId": "2390",
       "rank": 7,
-      "wins": 11,
+      "wins": 12,
       "losses": 2,
       "ties": 0,
       "conference": "ACC",
       "remainingGames": 1,
       "rankedOpponentsRemaining": 1,
-      "remainingStrength": 0.85,
-      "recentForm": "LWWWL"
+      "remainingStrength": 1,
+      "recentForm": "WLWWW"
     },
     {
       "teamId": "252",
@@ -123,13 +123,13 @@
       "teamId": "2641",
       "rank": 10,
       "wins": 11,
-      "losses": 2,
+      "losses": 3,
       "ties": 0,
       "conference": "Big 12",
-      "remainingGames": 1,
-      "rankedOpponentsRemaining": 1,
-      "remainingStrength": 0.85,
-      "recentForm": "LWWWW"
+      "remainingGames": 0,
+      "rankedOpponentsRemaining": 0,
+      "remainingStrength": null,
+      "recentForm": "LLWWW"
     },
     {
       "teamId": "2294",
@@ -138,9 +138,9 @@
       "losses": 2,
       "ties": 0,
       "conference": "Big Ten",
-      "remainingGames": 0,
-      "rankedOpponentsRemaining": 0,
-      "remainingStrength": null,
+      "remainingGames": 1,
+      "rankedOpponentsRemaining": 1,
+      "remainingStrength": 0.92,
       "recentForm": "WWWWW"
     },
     {
