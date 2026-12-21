@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-20T14:36:27.943Z",
+  "generatedAt": "2026-12-21T17:57:11.116Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -9182,12 +9182,12 @@
     {
       "teamId": "202",
       "name": "fumblesLostOpponent",
-      "value": 9
+      "value": 10
     },
     {
       "teamId": "202",
       "name": "fumblesRecovered",
-      "value": 9
+      "value": 10
     },
     {
       "teamId": "202",
@@ -9267,7 +9267,7 @@
     {
       "teamId": "202",
       "name": "netPassingYardsOpponent",
-      "value": 2918
+      "value": 2919
     },
     {
       "teamId": "202",
@@ -9332,12 +9332,12 @@
     {
       "teamId": "202",
       "name": "possessionTime",
-      "value": 21343
+      "value": 21403
     },
     {
       "teamId": "202",
       "name": "possessionTimeOpponent",
-      "value": 25314
+      "value": 25388
     },
     {
       "teamId": "202",
@@ -9447,7 +9447,7 @@
     {
       "teamId": "202",
       "name": "totalYardsOpponent",
-      "value": 5092
+      "value": 5093
     },
     {
       "teamId": "202",
@@ -9457,7 +9457,7 @@
     {
       "teamId": "202",
       "name": "turnoversOpponent",
-      "value": 20
+      "value": 21
     },
     {
       "teamId": "2026",
@@ -10722,7 +10722,7 @@
     {
       "teamId": "2084",
       "name": "firstDowns",
-      "value": 263
+      "value": 262
     },
     {
       "teamId": "2084",
@@ -10907,7 +10907,7 @@
     {
       "teamId": "2084",
       "name": "possessionTime",
-      "value": 25058
+      "value": 25146
     },
     {
       "teamId": "2084",
@@ -12487,7 +12487,7 @@
     {
       "teamId": "2132",
       "name": "possessionTimeOpponent",
-      "value": 23574
+      "value": 23590
     },
     {
       "teamId": "2132",
@@ -13677,7 +13677,7 @@
     {
       "teamId": "2226",
       "name": "netPassingYardsOpponent",
-      "value": 3154
+      "value": 3163
     },
     {
       "teamId": "2226",
@@ -13687,7 +13687,7 @@
     {
       "teamId": "2226",
       "name": "passAttemptsOpponent",
-      "value": 402
+      "value": 400
     },
     {
       "teamId": "2226",
@@ -13857,7 +13857,7 @@
     {
       "teamId": "2226",
       "name": "totalYardsOpponent",
-      "value": 5866
+      "value": 5875
     },
     {
       "teamId": "2226",
@@ -22382,7 +22382,7 @@
     {
       "teamId": "249",
       "name": "firstDownsOpponent",
-      "value": 274
+      "value": 273
     },
     {
       "teamId": "249",
@@ -22567,7 +22567,7 @@
     {
       "teamId": "249",
       "name": "possessionTimeOpponent",
-      "value": 23708
+      "value": 23796
     },
     {
       "teamId": "249",
@@ -34532,7 +34532,7 @@
     {
       "teamId": "333",
       "name": "possessionTime",
-      "value": 24952
+      "value": 24968
     },
     {
       "teamId": "333",
@@ -34692,7 +34692,7 @@
     {
       "teamId": "338",
       "name": "fumblesLost",
-      "value": 4
+      "value": 5
     },
     {
       "teamId": "338",
@@ -34707,7 +34707,7 @@
     {
       "teamId": "338",
       "name": "fumblesRecoveredOpponent",
-      "value": 4
+      "value": 5
     },
     {
       "teamId": "338",
@@ -34777,7 +34777,7 @@
     {
       "teamId": "338",
       "name": "netPassingYards",
-      "value": 3185
+      "value": 3186
     },
     {
       "teamId": "338",
@@ -34847,12 +34847,12 @@
     {
       "teamId": "338",
       "name": "possessionTime",
-      "value": 21151
+      "value": 21225
     },
     {
       "teamId": "338",
       "name": "possessionTimeOpponent",
-      "value": 25515
+      "value": 25575
     },
     {
       "teamId": "338",
@@ -34957,7 +34957,7 @@
     {
       "teamId": "338",
       "name": "totalYards",
-      "value": 4798
+      "value": 4799
     },
     {
       "teamId": "338",
@@ -34967,7 +34967,7 @@
     {
       "teamId": "338",
       "name": "turnovers",
-      "value": 13
+      "value": 14
     },
     {
       "teamId": "338",
@@ -36667,7 +36667,7 @@
     {
       "teamId": "41",
       "name": "netPassingYards",
-      "value": 3130
+      "value": 3139
     },
     {
       "teamId": "41",
@@ -36677,7 +36677,7 @@
     {
       "teamId": "41",
       "name": "passAttempts",
-      "value": 355
+      "value": 353
     },
     {
       "teamId": "41",
@@ -36847,7 +36847,7 @@
     {
       "teamId": "41",
       "name": "totalYards",
-      "value": 5696
+      "value": 5705
     },
     {
       "teamId": "41",
