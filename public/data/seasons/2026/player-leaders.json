@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-22T15:55:27.168Z",
+  "generatedAt": "2026-12-24T15:44:07.359Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -52,6 +52,14 @@
       "value": 3533
     },
     {
+      "playerId": "4878681",
+      "name": "Davis Warren",
+      "teamId": "24",
+      "category": "passing",
+      "stat": "YDS",
+      "value": 3358
+    },
+    {
       "playerId": "5105849",
       "name": "Devon Dampier",
       "teamId": "254",
@@ -76,20 +84,12 @@
       "value": 3307
     },
     {
-      "playerId": "4685454",
-      "name": "Jayden Maiava",
-      "teamId": "30",
+      "playerId": "4685740",
+      "name": "Max Johnson",
+      "teamId": "290",
       "category": "passing",
       "stat": "YDS",
-      "value": 3252
-    },
-    {
-      "playerId": "5078810",
-      "name": "Sam Leavitt",
-      "teamId": "99",
-      "category": "passing",
-      "stat": "YDS",
-      "value": 3248
+      "value": 3298
     },
     {
       "playerId": "5219258",
@@ -172,20 +172,20 @@
       "value": 1339
     },
     {
+      "playerId": "5289510",
+      "name": "Jesse Legree",
+      "teamId": "204",
+      "category": "receiving",
+      "stat": "YDS",
+      "value": 1573
+    },
+    {
       "playerId": "5079720",
       "name": "Jeremiah Smith",
       "teamId": "194",
       "category": "receiving",
       "stat": "YDS",
       "value": 1572
-    },
-    {
-      "playerId": "5289510",
-      "name": "Jesse Legree",
-      "teamId": "204",
-      "category": "receiving",
-      "stat": "YDS",
-      "value": 1541
     },
     {
       "playerId": "5146735",
