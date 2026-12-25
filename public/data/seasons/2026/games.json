@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T00:16:38.845Z",
+  "generatedAt": "2026-12-25T15:46:00.536Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -15745,9 +15745,9 @@
       "awayId": "21",
       "homeName": "UNLV",
       "awayName": "San Diego State",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 47,
+      "awayScore": 25,
+      "status": "final",
       "venue": "Clarence T.C. Ching Athletics Complex",
       "neutralSite": true
     },
