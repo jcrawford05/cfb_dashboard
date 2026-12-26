@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T15:46:00.536Z",
+  "generatedAt": "2026-12-26T23:41:09.153Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -473,9 +473,9 @@
     },
     {
       "teamId": "221",
-      "games": 12,
+      "games": 13,
       "wins": 6,
-      "losses": 6,
+      "losses": 7,
       "ties": 0
     },
     {
@@ -977,8 +977,8 @@
     },
     {
       "teamId": "256",
-      "games": 12,
-      "wins": 9,
+      "games": 13,
+      "wins": 10,
       "losses": 3,
       "ties": 0
     },
@@ -1019,9 +1019,9 @@
     },
     {
       "teamId": "258",
-      "games": 12,
+      "games": 13,
       "wins": 7,
-      "losses": 5,
+      "losses": 6,
       "ties": 0
     },
     {
@@ -1600,8 +1600,8 @@
     },
     {
       "teamId": "77",
-      "games": 12,
-      "wins": 7,
+      "games": 13,
+      "wins": 8,
       "losses": 5,
       "ties": 0
     },

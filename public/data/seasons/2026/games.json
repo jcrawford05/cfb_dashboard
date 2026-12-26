@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-25T15:46:00.536Z",
+  "generatedAt": "2026-12-26T23:41:09.153Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -15762,9 +15762,9 @@
       "awayId": "258",
       "homeName": "Northwestern",
       "awayName": "Virginia",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 20,
+      "awayScore": 14,
+      "status": "final",
       "venue": "Yankee Stadium",
       "neutralSite": true
     },
@@ -15779,9 +15779,9 @@
       "awayId": "256",
       "homeName": "Pittsburgh",
       "awayName": "James Madison",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 17,
+      "awayScore": 31,
+      "status": "final",
       "venue": "Fenway Park",
       "neutralSite": true
     },
