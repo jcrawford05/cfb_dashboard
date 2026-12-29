@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T15:24:11.148Z",
+  "generatedAt": "2026-12-29T16:35:08.436Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -194,14 +194,14 @@
     {
       "teamId": "12",
       "rank": 16,
-      "wins": 9,
+      "wins": 10,
       "losses": 3,
       "ties": 0,
       "conference": "Big 12",
-      "remainingGames": 1,
+      "remainingGames": 0,
       "rankedOpponentsRemaining": 0,
-      "remainingStrength": 0.58,
-      "recentForm": "WWLWL"
+      "remainingStrength": null,
+      "recentForm": "WWWLW"
     },
     {
       "teamId": "2483",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T15:24:11.148Z",
+  "generatedAt": "2026-12-29T16:35:08.436Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -642,37 +642,37 @@
     {
       "teamId": "12",
       "name": "firstDowns",
-      "value": 258
+      "value": 279
     },
     {
       "teamId": "12",
       "name": "firstDownsOpponent",
-      "value": 226
+      "value": 244
     },
     {
       "teamId": "12",
       "name": "fourthDownConversions",
-      "value": 7
+      "value": 9
     },
     {
       "teamId": "12",
       "name": "fourthDownConversionsOpponent",
-      "value": 13
+      "value": 15
     },
     {
       "teamId": "12",
       "name": "fourthDowns",
-      "value": 16
+      "value": 18
     },
     {
       "teamId": "12",
       "name": "fourthDownsOpponent",
-      "value": 36
+      "value": 40
     },
     {
       "teamId": "12",
       "name": "fumblesLost",
-      "value": 4
+      "value": 6
     },
     {
       "teamId": "12",
@@ -687,12 +687,12 @@
     {
       "teamId": "12",
       "name": "fumblesRecoveredOpponent",
-      "value": 4
+      "value": 6
     },
     {
       "teamId": "12",
       "name": "games",
-      "value": 12
+      "value": 13
     },
     {
       "teamId": "12",
@@ -727,12 +727,12 @@
     {
       "teamId": "12",
       "name": "kickReturns",
-      "value": 8
+      "value": 10
     },
     {
       "teamId": "12",
       "name": "kickReturnsOpponent",
-      "value": 10
+      "value": 12
     },
     {
       "teamId": "12",
@@ -747,42 +747,42 @@
     {
       "teamId": "12",
       "name": "kickReturnYards",
-      "value": 163
+      "value": 196
     },
     {
       "teamId": "12",
       "name": "kickReturnYardsOpponent",
-      "value": 237
+      "value": 259
     },
     {
       "teamId": "12",
       "name": "netPassingYards",
-      "value": 3800
+      "value": 4097
     },
     {
       "teamId": "12",
       "name": "netPassingYardsOpponent",
-      "value": 2513
+      "value": 2820
     },
     {
       "teamId": "12",
       "name": "passAttempts",
-      "value": 424
+      "value": 458
     },
     {
       "teamId": "12",
       "name": "passAttemptsOpponent",
-      "value": 385
+      "value": 419
     },
     {
       "teamId": "12",
       "name": "passCompletions",
-      "value": 302
+      "value": 330
     },
     {
       "teamId": "12",
       "name": "passCompletionsOpponent",
-      "value": 219
+      "value": 242
     },
     {
       "teamId": "12",
@@ -797,7 +797,7 @@
     {
       "teamId": "12",
       "name": "passingTDs",
-      "value": 29
+      "value": 30
     },
     {
       "teamId": "12",
@@ -807,37 +807,37 @@
     {
       "teamId": "12",
       "name": "penalties",
-      "value": 74
+      "value": 80
     },
     {
       "teamId": "12",
       "name": "penaltiesOpponent",
-      "value": 76
+      "value": 82
     },
     {
       "teamId": "12",
       "name": "penaltyYards",
-      "value": 711
+      "value": 765
     },
     {
       "teamId": "12",
       "name": "penaltyYardsOpponent",
-      "value": 640
+      "value": 690
     },
     {
       "teamId": "12",
       "name": "possessionTime",
-      "value": 22357
+      "value": 24203
     },
     {
       "teamId": "12",
       "name": "possessionTimeOpponent",
-      "value": 20843
+      "value": 22597
     },
     {
       "teamId": "12",
       "name": "puntReturns",
-      "value": 12
+      "value": 13
     },
     {
       "teamId": "12",
@@ -857,7 +857,7 @@
     {
       "teamId": "12",
       "name": "puntReturnYards",
-      "value": 145
+      "value": 152
     },
     {
       "teamId": "12",
@@ -867,32 +867,32 @@
     {
       "teamId": "12",
       "name": "rushingAttempts",
-      "value": 380
+      "value": 411
     },
     {
       "teamId": "12",
       "name": "rushingAttemptsOpponent",
-      "value": 432
+      "value": 461
     },
     {
       "teamId": "12",
       "name": "rushingTDs",
-      "value": 21
+      "value": 23
     },
     {
       "teamId": "12",
       "name": "rushingTDsOpponent",
-      "value": 18
+      "value": 20
     },
     {
       "teamId": "12",
       "name": "rushingYards",
-      "value": 1380
+      "value": 1476
     },
     {
       "teamId": "12",
       "name": "rushingYardsOpponent",
-      "value": 1775
+      "value": 1852
     },
     {
       "teamId": "12",
@@ -902,52 +902,52 @@
     {
       "teamId": "12",
       "name": "sacksOpponent",
-      "value": 34
+      "value": 37
     },
     {
       "teamId": "12",
       "name": "tacklesForLoss",
-      "value": 73
+      "value": 77
     },
     {
       "teamId": "12",
       "name": "tacklesForLossOpponent",
-      "value": 64
+      "value": 72
     },
     {
       "teamId": "12",
       "name": "thirdDownConversions",
-      "value": 75
+      "value": 80
     },
     {
       "teamId": "12",
       "name": "thirdDownConversionsOpponent",
-      "value": 66
+      "value": 71
     },
     {
       "teamId": "12",
       "name": "thirdDowns",
-      "value": 160
+      "value": 172
     },
     {
       "teamId": "12",
       "name": "thirdDownsOpponent",
-      "value": 176
+      "value": 189
     },
     {
       "teamId": "12",
       "name": "totalYards",
-      "value": 5180
+      "value": 5573
     },
     {
       "teamId": "12",
       "name": "totalYardsOpponent",
-      "value": 4288
+      "value": 4672
     },
     {
       "teamId": "12",
       "name": "turnovers",
-      "value": 12
+      "value": 14
     },
     {
       "teamId": "12",
@@ -2847,32 +2847,32 @@
     {
       "teamId": "150",
       "name": "firstDowns",
-      "value": 244
+      "value": 262
     },
     {
       "teamId": "150",
       "name": "firstDownsOpponent",
-      "value": 211
+      "value": 232
     },
     {
       "teamId": "150",
       "name": "fourthDownConversions",
-      "value": 13
+      "value": 15
     },
     {
       "teamId": "150",
       "name": "fourthDownConversionsOpponent",
-      "value": 10
+      "value": 12
     },
     {
       "teamId": "150",
       "name": "fourthDowns",
-      "value": 22
+      "value": 26
     },
     {
       "teamId": "150",
       "name": "fourthDownsOpponent",
-      "value": 26
+      "value": 28
     },
     {
       "teamId": "150",
@@ -2882,12 +2882,12 @@
     {
       "teamId": "150",
       "name": "fumblesLostOpponent",
-      "value": 9
+      "value": 11
     },
     {
       "teamId": "150",
       "name": "fumblesRecovered",
-      "value": 9
+      "value": 11
     },
     {
       "teamId": "150",
@@ -2897,7 +2897,7 @@
     {
       "teamId": "150",
       "name": "games",
-      "value": 12
+      "value": 13
     },
     {
       "teamId": "150",
@@ -2932,12 +2932,12 @@
     {
       "teamId": "150",
       "name": "kickReturns",
-      "value": 12
+      "value": 14
     },
     {
       "teamId": "150",
       "name": "kickReturnsOpponent",
-      "value": 23
+      "value": 25
     },
     {
       "teamId": "150",
@@ -2952,42 +2952,42 @@
     {
       "teamId": "150",
       "name": "kickReturnYards",
-      "value": 243
+      "value": 265
     },
     {
       "teamId": "150",
       "name": "kickReturnYardsOpponent",
-      "value": 475
+      "value": 508
     },
     {
       "teamId": "150",
       "name": "netPassingYards",
-      "value": 2630
+      "value": 2937
     },
     {
       "teamId": "150",
       "name": "netPassingYardsOpponent",
-      "value": 2441
+      "value": 2738
     },
     {
       "teamId": "150",
       "name": "passAttempts",
-      "value": 393
+      "value": 427
     },
     {
       "teamId": "150",
       "name": "passAttemptsOpponent",
-      "value": 353
+      "value": 387
     },
     {
       "teamId": "150",
       "name": "passCompletions",
-      "value": 235
+      "value": 258
     },
     {
       "teamId": "150",
       "name": "passCompletionsOpponent",
-      "value": 218
+      "value": 246
     },
     {
       "teamId": "150",
@@ -3007,37 +3007,37 @@
     {
       "teamId": "150",
       "name": "passingTDsOpponent",
-      "value": 10
+      "value": 11
     },
     {
       "teamId": "150",
       "name": "penalties",
-      "value": 78
+      "value": 84
     },
     {
       "teamId": "150",
       "name": "penaltiesOpponent",
-      "value": 99
+      "value": 105
     },
     {
       "teamId": "150",
       "name": "penaltyYards",
-      "value": 694
+      "value": 744
     },
     {
       "teamId": "150",
       "name": "penaltyYardsOpponent",
-      "value": 835
+      "value": 889
     },
     {
       "teamId": "150",
       "name": "possessionTime",
-      "value": 22136
+      "value": 23890
     },
     {
       "teamId": "150",
       "name": "possessionTimeOpponent",
-      "value": 19519
+      "value": 21365
     },
     {
       "teamId": "150",
@@ -3047,7 +3047,7 @@
     {
       "teamId": "150",
       "name": "puntReturnsOpponent",
-      "value": 14
+      "value": 15
     },
     {
       "teamId": "150",
@@ -3067,42 +3067,42 @@
     {
       "teamId": "150",
       "name": "puntReturnYardsOpponent",
-      "value": 137
+      "value": 144
     },
     {
       "teamId": "150",
       "name": "rushingAttempts",
-      "value": 397
+      "value": 426
     },
     {
       "teamId": "150",
       "name": "rushingAttemptsOpponent",
-      "value": 408
+      "value": 439
     },
     {
       "teamId": "150",
       "name": "rushingTDs",
-      "value": 25
+      "value": 27
     },
     {
       "teamId": "150",
       "name": "rushingTDsOpponent",
-      "value": 12
+      "value": 14
     },
     {
       "teamId": "150",
       "name": "rushingYards",
-      "value": 2014
+      "value": 2091
     },
     {
       "teamId": "150",
       "name": "rushingYardsOpponent",
-      "value": 1378
+      "value": 1474
     },
     {
       "teamId": "150",
       "name": "sacks",
-      "value": 29
+      "value": 32
     },
     {
       "teamId": "150",
@@ -3112,42 +3112,42 @@
     {
       "teamId": "150",
       "name": "tacklesForLoss",
-      "value": 70
+      "value": 78
     },
     {
       "teamId": "150",
       "name": "tacklesForLossOpponent",
-      "value": 53
+      "value": 57
     },
     {
       "teamId": "150",
       "name": "thirdDownConversions",
-      "value": 64
+      "value": 69
     },
     {
       "teamId": "150",
       "name": "thirdDownConversionsOpponent",
-      "value": 51
+      "value": 56
     },
     {
       "teamId": "150",
       "name": "thirdDowns",
-      "value": 159
+      "value": 172
     },
     {
       "teamId": "150",
       "name": "thirdDownsOpponent",
-      "value": 159
+      "value": 171
     },
     {
       "teamId": "150",
       "name": "totalYards",
-      "value": 4644
+      "value": 5028
     },
     {
       "teamId": "150",
       "name": "totalYardsOpponent",
-      "value": 3819
+      "value": 4212
     },
     {
       "teamId": "150",
@@ -3157,7 +3157,7 @@
     {
       "teamId": "150",
       "name": "turnoversOpponent",
-      "value": 12
+      "value": 14
     },
     {
       "teamId": "151",
@@ -26157,12 +26157,12 @@
     {
       "teamId": "259",
       "name": "firstDowns",
-      "value": 259
+      "value": 272
     },
     {
       "teamId": "259",
       "name": "firstDownsOpponent",
-      "value": 221
+      "value": 240
     },
     {
       "teamId": "259",
@@ -26172,47 +26172,47 @@
     {
       "teamId": "259",
       "name": "fourthDownConversionsOpponent",
-      "value": 7
-    },
-    {
-      "teamId": "259",
-      "name": "fourthDowns",
-      "value": 29
-    },
-    {
-      "teamId": "259",
-      "name": "fourthDownsOpponent",
-      "value": 15
-    },
-    {
-      "teamId": "259",
-      "name": "fumblesLost",
-      "value": 11
-    },
-    {
-      "teamId": "259",
-      "name": "fumblesLostOpponent",
-      "value": 4
-    },
-    {
-      "teamId": "259",
-      "name": "fumblesRecovered",
-      "value": 4
-    },
-    {
-      "teamId": "259",
-      "name": "fumblesRecoveredOpponent",
-      "value": 11
-    },
-    {
-      "teamId": "259",
-      "name": "games",
       "value": 12
     },
     {
       "teamId": "259",
+      "name": "fourthDowns",
+      "value": 31
+    },
+    {
+      "teamId": "259",
+      "name": "fourthDownsOpponent",
+      "value": 21
+    },
+    {
+      "teamId": "259",
+      "name": "fumblesLost",
+      "value": 12
+    },
+    {
+      "teamId": "259",
+      "name": "fumblesLostOpponent",
+      "value": 5
+    },
+    {
+      "teamId": "259",
+      "name": "fumblesRecovered",
+      "value": 5
+    },
+    {
+      "teamId": "259",
+      "name": "fumblesRecoveredOpponent",
+      "value": 12
+    },
+    {
+      "teamId": "259",
+      "name": "games",
+      "value": 13
+    },
+    {
+      "teamId": "259",
       "name": "interceptions",
-      "value": 7
+      "value": 8
     },
     {
       "teamId": "259",
@@ -26242,12 +26242,12 @@
     {
       "teamId": "259",
       "name": "kickReturns",
-      "value": 13
+      "value": 18
     },
     {
       "teamId": "259",
       "name": "kickReturnsOpponent",
-      "value": 8
+      "value": 9
     },
     {
       "teamId": "259",
@@ -26262,42 +26262,42 @@
     {
       "teamId": "259",
       "name": "kickReturnYards",
-      "value": 308
+      "value": 358
     },
     {
       "teamId": "259",
       "name": "kickReturnYardsOpponent",
-      "value": 82
+      "value": 97
     },
     {
       "teamId": "259",
       "name": "netPassingYards",
-      "value": 3264
+      "value": 3325
     },
     {
       "teamId": "259",
       "name": "netPassingYardsOpponent",
-      "value": 2649
+      "value": 2697
     },
     {
       "teamId": "259",
       "name": "passAttempts",
-      "value": 432
+      "value": 444
     },
     {
       "teamId": "259",
       "name": "passAttemptsOpponent",
-      "value": 359
+      "value": 364
     },
     {
       "teamId": "259",
       "name": "passCompletions",
-      "value": 294
+      "value": 301
     },
     {
       "teamId": "259",
       "name": "passCompletionsOpponent",
-      "value": 231
+      "value": 235
     },
     {
       "teamId": "259",
@@ -26307,7 +26307,7 @@
     {
       "teamId": "259",
       "name": "passesInterceptedOpponent",
-      "value": 7
+      "value": 8
     },
     {
       "teamId": "259",
@@ -26317,47 +26317,47 @@
     {
       "teamId": "259",
       "name": "passingTDsOpponent",
-      "value": 13
+      "value": 14
     },
     {
       "teamId": "259",
       "name": "penalties",
-      "value": 68
+      "value": 72
     },
     {
       "teamId": "259",
       "name": "penaltiesOpponent",
-      "value": 77
+      "value": 78
     },
     {
       "teamId": "259",
       "name": "penaltyYards",
-      "value": 605
+      "value": 642
     },
     {
       "teamId": "259",
       "name": "penaltyYardsOpponent",
-      "value": 655
+      "value": 660
     },
     {
       "teamId": "259",
       "name": "possessionTime",
-      "value": 21910
+      "value": 23188
     },
     {
       "teamId": "259",
       "name": "possessionTimeOpponent",
-      "value": 21290
+      "value": 23612
     },
     {
       "teamId": "259",
       "name": "puntReturns",
-      "value": 20
+      "value": 21
     },
     {
       "teamId": "259",
       "name": "puntReturnsOpponent",
-      "value": 15
+      "value": 16
     },
     {
       "teamId": "259",
@@ -26372,42 +26372,42 @@
     {
       "teamId": "259",
       "name": "puntReturnYards",
-      "value": 407
+      "value": 386
     },
     {
       "teamId": "259",
       "name": "puntReturnYardsOpponent",
-      "value": 124
+      "value": 125
     },
     {
       "teamId": "259",
       "name": "rushingAttempts",
-      "value": 416
+      "value": 449
     },
     {
       "teamId": "259",
       "name": "rushingAttemptsOpponent",
-      "value": 408
+      "value": 470
     },
     {
       "teamId": "259",
       "name": "rushingTDs",
-      "value": 20
-    },
-    {
-      "teamId": "259",
-      "name": "rushingTDsOpponent",
       "value": 22
     },
     {
       "teamId": "259",
+      "name": "rushingTDsOpponent",
+      "value": 26
+    },
+    {
+      "teamId": "259",
       "name": "rushingYards",
-      "value": 1452
+      "value": 1668
     },
     {
       "teamId": "259",
       "name": "rushingYardsOpponent",
-      "value": 1588
+      "value": 1929
     },
     {
       "teamId": "259",
@@ -26417,57 +26417,57 @@
     {
       "teamId": "259",
       "name": "sacksOpponent",
-      "value": 37
+      "value": 39
     },
     {
       "teamId": "259",
       "name": "tacklesForLoss",
-      "value": 93
+      "value": 94
     },
     {
       "teamId": "259",
       "name": "tacklesForLossOpponent",
-      "value": 81
+      "value": 85
     },
     {
       "teamId": "259",
       "name": "thirdDownConversions",
-      "value": 68
+      "value": 69
     },
     {
       "teamId": "259",
       "name": "thirdDownConversionsOpponent",
-      "value": 59
+      "value": 63
     },
     {
       "teamId": "259",
       "name": "thirdDowns",
-      "value": 174
+      "value": 181
     },
     {
       "teamId": "259",
       "name": "thirdDownsOpponent",
-      "value": 161
+      "value": 175
     },
     {
       "teamId": "259",
       "name": "totalYards",
-      "value": 4716
+      "value": 4993
     },
     {
       "teamId": "259",
       "name": "totalYardsOpponent",
-      "value": 4237
+      "value": 4626
     },
     {
       "teamId": "259",
       "name": "turnovers",
-      "value": 18
+      "value": 20
     },
     {
       "teamId": "259",
       "name": "turnoversOpponent",
-      "value": 9
+      "value": 10
     },
     {
       "teamId": "26",
@@ -35292,17 +35292,17 @@
     {
       "teamId": "349",
       "name": "firstDowns",
-      "value": 241
+      "value": 260
     },
     {
       "teamId": "349",
       "name": "firstDownsOpponent",
-      "value": 227
+      "value": 240
     },
     {
       "teamId": "349",
       "name": "fourthDownConversions",
-      "value": 24
+      "value": 29
     },
     {
       "teamId": "349",
@@ -35312,37 +35312,37 @@
     {
       "teamId": "349",
       "name": "fourthDowns",
-      "value": 30
+      "value": 36
     },
     {
       "teamId": "349",
       "name": "fourthDownsOpponent",
-      "value": 19
+      "value": 21
     },
     {
       "teamId": "349",
       "name": "fumblesLost",
-      "value": 1
+      "value": 2
     },
     {
       "teamId": "349",
       "name": "fumblesLostOpponent",
-      "value": 4
+      "value": 5
     },
     {
       "teamId": "349",
       "name": "fumblesRecovered",
-      "value": 4
+      "value": 5
     },
     {
       "teamId": "349",
       "name": "fumblesRecoveredOpponent",
-      "value": 1
+      "value": 2
     },
     {
       "teamId": "349",
       "name": "games",
-      "value": 12
+      "value": 13
     },
     {
       "teamId": "349",
@@ -35352,7 +35352,7 @@
     {
       "teamId": "349",
       "name": "interceptionsOpponent",
-      "value": 6
+      "value": 7
     },
     {
       "teamId": "349",
@@ -35377,12 +35377,12 @@
     {
       "teamId": "349",
       "name": "kickReturns",
-      "value": 7
+      "value": 8
     },
     {
       "teamId": "349",
       "name": "kickReturnsOpponent",
-      "value": 44
+      "value": 49
     },
     {
       "teamId": "349",
@@ -35397,47 +35397,47 @@
     {
       "teamId": "349",
       "name": "kickReturnYards",
-      "value": 99
+      "value": 114
     },
     {
       "teamId": "349",
       "name": "kickReturnYardsOpponent",
-      "value": 883
+      "value": 933
     },
     {
       "teamId": "349",
       "name": "netPassingYards",
-      "value": 768
+      "value": 816
     },
     {
       "teamId": "349",
       "name": "netPassingYardsOpponent",
-      "value": 2457
+      "value": 2518
     },
     {
       "teamId": "349",
       "name": "passAttempts",
-      "value": 123
+      "value": 128
     },
     {
       "teamId": "349",
       "name": "passAttemptsOpponent",
-      "value": 310
+      "value": 322
     },
     {
       "teamId": "349",
       "name": "passCompletions",
-      "value": 67
+      "value": 71
     },
     {
       "teamId": "349",
       "name": "passCompletionsOpponent",
-      "value": 199
+      "value": 206
     },
     {
       "teamId": "349",
       "name": "passesIntercepted",
-      "value": 6
+      "value": 7
     },
     {
       "teamId": "349",
@@ -35447,7 +35447,7 @@
     {
       "teamId": "349",
       "name": "passingTDs",
-      "value": 6
+      "value": 7
     },
     {
       "teamId": "349",
@@ -35457,42 +35457,42 @@
     {
       "teamId": "349",
       "name": "penalties",
-      "value": 40
+      "value": 41
     },
     {
       "teamId": "349",
       "name": "penaltiesOpponent",
-      "value": 58
+      "value": 62
     },
     {
       "teamId": "349",
       "name": "penaltyYards",
-      "value": 345
+      "value": 350
     },
     {
       "teamId": "349",
       "name": "penaltyYardsOpponent",
-      "value": 413
+      "value": 450
     },
     {
       "teamId": "349",
       "name": "possessionTime",
-      "value": 24106
+      "value": 26428
     },
     {
       "teamId": "349",
       "name": "possessionTimeOpponent",
-      "value": 19384
+      "value": 20662
     },
     {
       "teamId": "349",
       "name": "puntReturns",
-      "value": 14
+      "value": 15
     },
     {
       "teamId": "349",
       "name": "puntReturnsOpponent",
-      "value": 7
+      "value": 8
     },
     {
       "teamId": "349",
@@ -35507,47 +35507,47 @@
     {
       "teamId": "349",
       "name": "puntReturnYards",
-      "value": 122
+      "value": 123
     },
     {
       "teamId": "349",
       "name": "puntReturnYardsOpponent",
-      "value": 41
+      "value": 20
     },
     {
       "teamId": "349",
       "name": "rushingAttempts",
-      "value": 624
+      "value": 686
     },
     {
       "teamId": "349",
       "name": "rushingAttemptsOpponent",
-      "value": 411
+      "value": 444
     },
     {
       "teamId": "349",
       "name": "rushingTDs",
-      "value": 39
+      "value": 43
     },
     {
       "teamId": "349",
       "name": "rushingTDsOpponent",
-      "value": 16
+      "value": 18
     },
     {
       "teamId": "349",
       "name": "rushingYards",
-      "value": 3711
+      "value": 4052
     },
     {
       "teamId": "349",
       "name": "rushingYardsOpponent",
-      "value": 2068
+      "value": 2284
     },
     {
       "teamId": "349",
       "name": "sacks",
-      "value": 12
+      "value": 14
     },
     {
       "teamId": "349",
@@ -35557,52 +35557,52 @@
     {
       "teamId": "349",
       "name": "tacklesForLoss",
-      "value": 32
+      "value": 36
     },
     {
       "teamId": "349",
       "name": "tacklesForLossOpponent",
-      "value": 35
+      "value": 36
     },
     {
       "teamId": "349",
       "name": "thirdDownConversions",
-      "value": 64
+      "value": 68
     },
     {
       "teamId": "349",
       "name": "thirdDownConversionsOpponent",
-      "value": 67
+      "value": 68
     },
     {
       "teamId": "349",
       "name": "thirdDowns",
-      "value": 146
+      "value": 160
     },
     {
       "teamId": "349",
       "name": "thirdDownsOpponent",
-      "value": 141
+      "value": 148
     },
     {
       "teamId": "349",
       "name": "totalYards",
-      "value": 4479
+      "value": 4868
     },
     {
       "teamId": "349",
       "name": "totalYardsOpponent",
-      "value": 4525
+      "value": 4802
     },
     {
       "teamId": "349",
       "name": "turnovers",
-      "value": 6
+      "value": 7
     },
     {
       "teamId": "349",
       "name": "turnoversOpponent",
-      "value": 10
+      "value": 12
     },
     {
       "teamId": "356",

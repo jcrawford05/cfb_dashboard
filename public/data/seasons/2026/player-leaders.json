@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T15:24:11.148Z",
+  "generatedAt": "2026-12-29T16:35:08.436Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -28,20 +28,20 @@
       "value": 4011
     },
     {
+      "playerId": "4801717",
+      "name": "Noah Fifita",
+      "teamId": "12",
+      "category": "passing",
+      "stat": "YDS",
+      "value": 3985
+    },
+    {
       "playerId": "5219834",
       "name": "Drew Mestemaker",
       "teamId": "197",
       "category": "passing",
       "stat": "YDS",
       "value": 3926
-    },
-    {
-      "playerId": "4801717",
-      "name": "Noah Fifita",
-      "teamId": "12",
-      "category": "passing",
-      "stat": "YDS",
-      "value": 3688
     },
     {
       "playerId": "5084084",
@@ -124,20 +124,20 @@
       "value": 1601
     },
     {
+      "playerId": "5164332",
+      "name": "Nate Sheppard",
+      "teamId": "150",
+      "category": "rushing",
+      "stat": "YDS",
+      "value": 1562
+    },
+    {
       "playerId": "5146712",
       "name": "Dylan Riley",
       "teamId": "68",
       "category": "rushing",
       "stat": "YDS",
       "value": 1527
-    },
-    {
-      "playerId": "5164332",
-      "name": "Nate Sheppard",
-      "teamId": "150",
-      "category": "rushing",
-      "stat": "YDS",
-      "value": 1508
     },
     {
       "playerId": "5151369",

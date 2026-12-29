@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-27T15:24:11.148Z",
+  "generatedAt": "2026-12-29T16:35:08.436Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -77,11 +77,11 @@
       "rank": 6,
       "rankPercentile": 80,
       "winPercentage": 0.86,
-      "scheduleStrength": 0.65,
+      "scheduleStrength": 0.64,
       "pointDifferential": 20.29,
       "pointDifferentialPercentile": 98.73,
-      "performanceScore": 83.41,
-      "gap": 3.41
+      "performanceScore": 83.11,
+      "gap": 3.11
     },
     {
       "teamId": "2633",
@@ -127,9 +127,9 @@
       "winPercentage": 0.85,
       "scheduleStrength": 0.57,
       "pointDifferential": 12.77,
-      "pointDifferentialPercentile": 91.56,
-      "performanceScore": 78.41,
-      "gap": 14.41
+      "pointDifferentialPercentile": 91.77,
+      "performanceScore": 78.48,
+      "gap": 14.48
     },
     {
       "teamId": "2294",
@@ -172,12 +172,12 @@
       "teamName": "Arizona",
       "rank": 14,
       "rankPercentile": 48,
-      "winPercentage": 0.75,
+      "winPercentage": 0.77,
       "scheduleStrength": 0.55,
-      "pointDifferential": 13,
-      "pointDifferentialPercentile": 92.19,
-      "performanceScore": 74.16,
-      "gap": 26.16
+      "pointDifferential": 12.77,
+      "pointDifferentialPercentile": 91.77,
+      "performanceScore": 74.8,
+      "gap": 26.8
     },
     {
       "teamId": "26",
@@ -187,9 +187,9 @@
       "winPercentage": 0.77,
       "scheduleStrength": 0.52,
       "pointDifferential": 10.46,
-      "pointDifferentialPercentile": 86.71,
-      "performanceScore": 72.38,
-      "gap": 28.38
+      "pointDifferentialPercentile": 87.13,
+      "performanceScore": 72.51,
+      "gap": 28.51
     },
     {
       "teamId": "248",
@@ -199,9 +199,9 @@
       "winPercentage": 0.75,
       "scheduleStrength": 0.61,
       "pointDifferential": 10.25,
-      "pointDifferentialPercentile": 85.65,
-      "performanceScore": 74,
-      "gap": 34
+      "pointDifferentialPercentile": 86.08,
+      "performanceScore": 74.12,
+      "gap": 34.12
     },
     {
       "teamId": "201",
@@ -295,9 +295,9 @@
       "winPercentage": 0.67,
       "scheduleStrength": 0.59,
       "pointDifferential": 10.75,
-      "pointDifferentialPercentile": 87.97,
-      "performanceScore": 70.76,
-      "gap": 62.76
+      "pointDifferentialPercentile": 88.4,
+      "performanceScore": 70.89,
+      "gap": 62.89
     },
     {
       "teamId": "167",
