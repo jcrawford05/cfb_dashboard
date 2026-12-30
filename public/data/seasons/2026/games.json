@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T16:35:08.436Z",
+  "generatedAt": "2026-12-30T17:03:12.148Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -15864,9 +15864,9 @@
       "awayId": "151",
       "homeName": "South Carolina",
       "awayName": "East Carolina",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 35,
+      "awayScore": 27,
+      "status": "final",
       "venue": "Protective Stadium",
       "neutralSite": true
     },
@@ -15881,9 +15881,9 @@
       "awayId": "197",
       "homeName": "Clemson",
       "awayName": "Oklahoma State",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 21,
+      "awayScore": 44,
+      "status": "final",
       "venue": "Camping World Stadium",
       "neutralSite": true
     },
@@ -15898,9 +15898,9 @@
       "awayId": "248",
       "homeName": "Oregon",
       "awayName": "Houston",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 38,
+      "awayScore": 16,
+      "status": "final",
       "venue": "Alamodome",
       "neutralSite": true
     },
