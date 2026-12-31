@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T17:03:12.148Z",
+  "generatedAt": "2026-12-31T16:28:41.110Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -15422,9 +15422,9 @@
       "awayId": "2390",
       "homeName": "Utah",
       "awayName": "Miami",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 35,
+      "awayScore": 18,
+      "status": "final",
       "venue": "State Farm Stadium",
       "neutralSite": true
     },
@@ -15915,9 +15915,9 @@
       "awayId": "97",
       "homeName": "Auburn",
       "awayName": "Louisville",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 61,
+      "awayScore": 17,
+      "status": "final",
       "venue": "EverBank Stadium",
       "neutralSite": true
     },
@@ -15932,9 +15932,9 @@
       "awayId": "213",
       "homeName": "Kentucky",
       "awayName": "Penn State",
-      "homeScore": null,
-      "awayScore": null,
-      "status": "scheduled",
+      "homeScore": 20,
+      "awayScore": 27,
+      "status": "final",
       "venue": "Nissan Stadium",
       "neutralSite": true
     },

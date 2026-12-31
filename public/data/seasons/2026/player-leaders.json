@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T17:03:12.148Z",
+  "generatedAt": "2026-12-31T16:28:41.110Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -17,7 +17,7 @@
       "teamId": "2390",
       "category": "passing",
       "stat": "YDS",
-      "value": 4337
+      "value": 4592
     },
     {
       "playerId": "4869991",
@@ -52,20 +52,20 @@
       "value": 3533
     },
     {
+      "playerId": "5105849",
+      "name": "Devon Dampier",
+      "teamId": "254",
+      "category": "passing",
+      "stat": "YDS",
+      "value": 3500
+    },
+    {
       "playerId": "4878681",
       "name": "Davis Warren",
       "teamId": "24",
       "category": "passing",
       "stat": "YDS",
       "value": 3358
-    },
-    {
-      "playerId": "5105849",
-      "name": "Devon Dampier",
-      "teamId": "254",
-      "category": "passing",
-      "stat": "YDS",
-      "value": 3329
     },
     {
       "playerId": "4801307",
@@ -212,6 +212,14 @@
       "value": 1332
     },
     {
+      "playerId": "5159175",
+      "name": "Malachi Toney",
+      "teamId": "2390",
+      "category": "receiving",
+      "stat": "YDS",
+      "value": 1327
+    },
+    {
       "playerId": "4691315",
       "name": "Umari Hatcher",
       "teamId": "183",
@@ -226,14 +234,6 @@
       "category": "receiving",
       "stat": "YDS",
       "value": 1272
-    },
-    {
-      "playerId": "5159175",
-      "name": "Malachi Toney",
-      "teamId": "2390",
-      "category": "receiving",
-      "stat": "YDS",
-      "value": 1269
     },
     {
       "playerId": "5290573",
