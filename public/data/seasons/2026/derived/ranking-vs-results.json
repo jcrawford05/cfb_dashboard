@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T16:28:41.110Z",
+  "generatedAt": "2026-12-31T20:56:02.810Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -220,12 +220,12 @@
       "teamName": "Florida",
       "rank": 18,
       "rankPercentile": 32,
-      "winPercentage": 0.67,
-      "scheduleStrength": 0.65,
-      "pointDifferential": 6.17,
-      "pointDifferentialPercentile": 77.64,
-      "performanceScore": 69.46,
-      "gap": 37.46
+      "winPercentage": 0.62,
+      "scheduleStrength": 0.64,
+      "pointDifferential": 5.38,
+      "pointDifferentialPercentile": 77.22,
+      "performanceScore": 66.98,
+      "gap": 34.98
     },
     {
       "teamId": "264",
@@ -233,11 +233,11 @@
       "rank": 19,
       "rankPercentile": 28,
       "winPercentage": 0.69,
-      "scheduleStrength": 0.53,
+      "scheduleStrength": 0.54,
       "pointDifferential": 5.69,
-      "pointDifferentialPercentile": 77.22,
-      "performanceScore": 66.76,
-      "gap": 38.76
+      "pointDifferentialPercentile": 77.64,
+      "performanceScore": 67.18,
+      "gap": 39.18
     },
     {
       "teamId": "2483",
@@ -281,11 +281,11 @@
       "rank": 23,
       "rankPercentile": 12,
       "winPercentage": 0.69,
-      "scheduleStrength": 0.58,
+      "scheduleStrength": 0.57,
       "pointDifferential": 8.23,
       "pointDifferentialPercentile": 81.01,
-      "performanceScore": 69.4,
-      "gap": 57.4
+      "performanceScore": 69.1,
+      "gap": 57.1
     },
     {
       "teamId": "145",
@@ -295,9 +295,9 @@
       "winPercentage": 0.67,
       "scheduleStrength": 0.58,
       "pointDifferential": 10.75,
-      "pointDifferentialPercentile": 88.82,
-      "performanceScore": 70.71,
-      "gap": 62.71
+      "pointDifferentialPercentile": 89.24,
+      "performanceScore": 70.84,
+      "gap": 62.84
     },
     {
       "teamId": "167",
