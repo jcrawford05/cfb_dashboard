@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T03:49:30.748Z",
+  "generatedAt": "2027-01-01T16:45:06.784Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -151,9 +151,9 @@
       "winPercentage": 0.69,
       "scheduleStrength": 0.63,
       "pointDifferential": 7.54,
-      "pointDifferentialPercentile": 80.59,
-      "performanceScore": 70.77,
-      "gap": 14.77
+      "pointDifferentialPercentile": 81.01,
+      "performanceScore": 70.9,
+      "gap": 14.9
     },
     {
       "teamId": "333",
@@ -199,9 +199,9 @@
       "winPercentage": 0.69,
       "scheduleStrength": 0.61,
       "pointDifferential": 7.77,
-      "pointDifferentialPercentile": 81.01,
-      "performanceScore": 70.3,
-      "gap": 30.3
+      "pointDifferentialPercentile": 81.43,
+      "performanceScore": 70.42,
+      "gap": 30.42
     },
     {
       "teamId": "201",
@@ -281,11 +281,11 @@
       "rank": 23,
       "rankPercentile": 12,
       "winPercentage": 0.69,
-      "scheduleStrength": 0.58,
+      "scheduleStrength": 0.57,
       "pointDifferential": 8.23,
-      "pointDifferentialPercentile": 81.43,
-      "performanceScore": 69.52,
-      "gap": 57.52
+      "pointDifferentialPercentile": 81.86,
+      "performanceScore": 69.35,
+      "gap": 57.35
     },
     {
       "teamId": "145",
@@ -293,11 +293,11 @@
       "rank": 24,
       "rankPercentile": 8,
       "winPercentage": 0.69,
-      "scheduleStrength": 0.59,
+      "scheduleStrength": 0.6,
       "pointDifferential": 10.77,
       "pointDifferentialPercentile": 89.03,
-      "performanceScore": 72.1,
-      "gap": 64.1
+      "performanceScore": 72.4,
+      "gap": 64.4
     },
     {
       "teamId": "167",
