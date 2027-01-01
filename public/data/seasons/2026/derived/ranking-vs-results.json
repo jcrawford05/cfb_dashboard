@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T20:56:02.810Z",
+  "generatedAt": "2027-01-01T03:49:30.748Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -53,11 +53,11 @@
       "rank": 4,
       "rankPercentile": 88,
       "winPercentage": 0.92,
-      "scheduleStrength": 0.53,
+      "scheduleStrength": 0.52,
       "pointDifferential": 25.92,
       "pointDifferentialPercentile": 99.16,
-      "performanceScore": 82.57,
-      "gap": -5.43
+      "performanceScore": 82.27,
+      "gap": -5.73
     },
     {
       "teamId": "251",
@@ -101,11 +101,11 @@
       "rank": 8,
       "rankPercentile": 72,
       "winPercentage": 0.79,
-      "scheduleStrength": 0.59,
+      "scheduleStrength": 0.58,
       "pointDifferential": 15.57,
       "pointDifferentialPercentile": 95.36,
-      "performanceScore": 77.74,
-      "gap": 5.74
+      "performanceScore": 77.44,
+      "gap": 5.44
     },
     {
       "teamId": "2641",
@@ -148,12 +148,12 @@
       "teamName": "USC",
       "rank": 12,
       "rankPercentile": 56,
-      "winPercentage": 0.75,
+      "winPercentage": 0.69,
       "scheduleStrength": 0.63,
-      "pointDifferential": 9.08,
-      "pointDifferentialPercentile": 83.54,
-      "performanceScore": 73.96,
-      "gap": 17.96
+      "pointDifferential": 7.54,
+      "pointDifferentialPercentile": 80.59,
+      "performanceScore": 70.77,
+      "gap": 14.77
     },
     {
       "teamId": "333",
@@ -184,12 +184,12 @@
       "teamName": "UCLA",
       "rank": 15,
       "rankPercentile": 44,
-      "winPercentage": 0.77,
+      "winPercentage": 0.79,
       "scheduleStrength": 0.52,
-      "pointDifferential": 10.46,
-      "pointDifferentialPercentile": 87.55,
-      "performanceScore": 72.64,
-      "gap": 28.64
+      "pointDifferential": 11.86,
+      "pointDifferentialPercentile": 90.3,
+      "performanceScore": 74.12,
+      "gap": 30.12
     },
     {
       "teamId": "248",
@@ -199,9 +199,9 @@
       "winPercentage": 0.69,
       "scheduleStrength": 0.61,
       "pointDifferential": 7.77,
-      "pointDifferentialPercentile": 80.59,
-      "performanceScore": 70.17,
-      "gap": 30.17
+      "pointDifferentialPercentile": 81.01,
+      "performanceScore": 70.3,
+      "gap": 30.3
     },
     {
       "teamId": "201",
@@ -211,9 +211,9 @@
       "winPercentage": 0.67,
       "scheduleStrength": 0.6,
       "pointDifferential": 4.75,
-      "pointDifferentialPercentile": 74.89,
-      "performanceScore": 67.14,
-      "gap": 31.14
+      "pointDifferentialPercentile": 75.32,
+      "performanceScore": 67.26,
+      "gap": 31.26
     },
     {
       "teamId": "57",
@@ -221,11 +221,11 @@
       "rank": 18,
       "rankPercentile": 32,
       "winPercentage": 0.62,
-      "scheduleStrength": 0.64,
+      "scheduleStrength": 0.65,
       "pointDifferential": 5.38,
       "pointDifferentialPercentile": 77.22,
-      "performanceScore": 66.98,
-      "gap": 34.98
+      "performanceScore": 67.28,
+      "gap": 35.28
     },
     {
       "teamId": "264",
@@ -233,11 +233,11 @@
       "rank": 19,
       "rankPercentile": 28,
       "winPercentage": 0.69,
-      "scheduleStrength": 0.54,
+      "scheduleStrength": 0.53,
       "pointDifferential": 5.69,
       "pointDifferentialPercentile": 77.64,
-      "performanceScore": 67.18,
-      "gap": 39.18
+      "performanceScore": 66.88,
+      "gap": 38.88
     },
     {
       "teamId": "2483",
@@ -281,23 +281,23 @@
       "rank": 23,
       "rankPercentile": 12,
       "winPercentage": 0.69,
-      "scheduleStrength": 0.57,
+      "scheduleStrength": 0.58,
       "pointDifferential": 8.23,
-      "pointDifferentialPercentile": 81.01,
-      "performanceScore": 69.1,
-      "gap": 57.1
+      "pointDifferentialPercentile": 81.43,
+      "performanceScore": 69.52,
+      "gap": 57.52
     },
     {
       "teamId": "145",
       "teamName": "Ole Miss",
       "rank": 24,
       "rankPercentile": 8,
-      "winPercentage": 0.67,
-      "scheduleStrength": 0.58,
-      "pointDifferential": 10.75,
-      "pointDifferentialPercentile": 89.24,
-      "performanceScore": 70.84,
-      "gap": 62.84
+      "winPercentage": 0.69,
+      "scheduleStrength": 0.59,
+      "pointDifferential": 10.77,
+      "pointDifferentialPercentile": 89.03,
+      "performanceScore": 72.1,
+      "gap": 64.1
     },
     {
       "teamId": "167",

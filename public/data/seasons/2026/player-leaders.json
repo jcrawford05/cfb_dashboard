@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-31T20:56:02.810Z",
+  "generatedAt": "2027-01-01T03:49:30.748Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -44,12 +44,20 @@
       "value": 3926
     },
     {
+      "playerId": "4685454",
+      "name": "Jayden Maiava",
+      "teamId": "30",
+      "category": "passing",
+      "stat": "YDS",
+      "value": 3621
+    },
+    {
       "playerId": "5084084",
       "name": "Kevin Jennings",
       "teamId": "2567",
       "category": "passing",
       "stat": "YDS",
-      "value": 3533
+      "value": 3529
     },
     {
       "playerId": "5105849",
@@ -58,6 +66,14 @@
       "category": "passing",
       "stat": "YDS",
       "value": 3500
+    },
+    {
+      "playerId": "4911529",
+      "name": "Trinidad Chambliss",
+      "teamId": "145",
+      "category": "passing",
+      "stat": "YDS",
+      "value": 3435
     },
     {
       "playerId": "4878681",
@@ -74,22 +90,6 @@
       "category": "passing",
       "stat": "YDS",
       "value": 3327
-    },
-    {
-      "playerId": "5165807",
-      "name": "Marcus Stokes",
-      "teamId": "235",
-      "category": "passing",
-      "stat": "YDS",
-      "value": 3307
-    },
-    {
-      "playerId": "4685740",
-      "name": "Max Johnson",
-      "teamId": "290",
-      "category": "passing",
-      "stat": "YDS",
-      "value": 3298
     },
     {
       "playerId": "5219258",
