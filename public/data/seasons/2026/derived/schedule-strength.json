@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2027-01-01T21:20:46.838Z",
+  "generatedAt": "2027-01-02T03:31:03.379Z",
   "season": 2026,
   "sources": [
     "cfbd"
@@ -46,7 +46,7 @@
     },
     {
       "teamId": "12",
-      "completedScore": 0.55,
+      "completedScore": 0.54,
       "remainingScore": null,
       "completedSample": 13,
       "remainingSample": 0,
@@ -94,7 +94,7 @@
     },
     {
       "teamId": "142",
-      "completedScore": 0.56,
+      "completedScore": 0.57,
       "remainingScore": null,
       "completedSample": 13,
       "remainingSample": 0,
@@ -662,7 +662,7 @@
     },
     {
       "teamId": "2305",
-      "completedScore": 0.55,
+      "completedScore": 0.54,
       "remainingScore": null,
       "completedSample": 12,
       "remainingSample": 0,
@@ -1046,10 +1046,10 @@
     },
     {
       "teamId": "252",
-      "completedScore": 0.57,
-      "remainingScore": 0.92,
-      "completedSample": 13,
-      "remainingSample": 1,
+      "completedScore": 0.59,
+      "remainingScore": null,
+      "completedSample": 14,
+      "remainingSample": 0,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -1094,10 +1094,10 @@
     },
     {
       "teamId": "254",
-      "completedScore": 0.59,
-      "remainingScore": null,
+      "completedScore": 0.58,
+      "remainingScore": 0.92,
       "completedSample": 14,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -1222,7 +1222,7 @@
     },
     {
       "teamId": "2628",
-      "completedScore": 0.57,
+      "completedScore": 0.56,
       "remainingScore": null,
       "completedSample": 12,
       "remainingSample": 0,
@@ -1582,7 +1582,7 @@
     },
     {
       "teamId": "3101",
-      "completedScore": 0.83,
+      "completedScore": 0.77,
       "remainingScore": null,
       "completedSample": 1,
       "remainingSample": 0,
@@ -1678,7 +1678,7 @@
     },
     {
       "teamId": "36",
-      "completedScore": 0.58,
+      "completedScore": 0.57,
       "remainingScore": null,
       "completedSample": 12,
       "remainingSample": 0,
@@ -1790,10 +1790,10 @@
     },
     {
       "teamId": "61",
-      "completedScore": 0.57,
-      "remainingScore": 0.85,
-      "completedSample": 13,
-      "remainingSample": 1,
+      "completedScore": 0.59,
+      "remainingScore": null,
+      "completedSample": 14,
+      "remainingSample": 0,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
@@ -1863,9 +1863,9 @@
     {
       "teamId": "87",
       "completedScore": 0.55,
-      "remainingScore": null,
+      "remainingScore": 1,
       "completedSample": 13,
-      "remainingSample": 0,
+      "remainingSample": 1,
       "formulaVersion": "opponent-win-pct-v1"
     },
     {
